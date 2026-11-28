@@ -3,12 +3,6 @@
   "days_fwd": 6,
   "days": [
     {
-      "date": "2026-11-05",
-      "display": "11월 5일 (목)",
-      "is_today": false,
-      "games": []
-    },
-    {
       "date": "2026-11-06",
       "display": "11월 6일 (금)",
       "is_today": false,
@@ -70,7 +64,7 @@
           "status": "경기 취소(우천 등)",
           "state": "cancel",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -96,7 +90,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -122,7 +116,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -142,7 +136,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -162,7 +156,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -182,7 +176,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "가요시",
+          "venue": "嘉義市",
           "venue_jp": "嘉義市",
           "series": ""
         }
@@ -202,7 +196,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "가요시",
+          "venue": "嘉義市",
           "venue_jp": "嘉義市",
           "series": ""
         }
@@ -222,7 +216,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "가요시",
+          "venue": "嘉義市",
           "venue_jp": "嘉義市",
           "series": ""
         }
@@ -248,7 +242,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "가요시",
+          "venue": "嘉義市",
           "venue_jp": "嘉義市",
           "series": ""
         }
@@ -268,7 +262,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -283,7 +277,7 @@
     {
       "date": "2026-11-28",
       "display": "11월 28일 (토)",
-      "is_today": true,
+      "is_today": false,
       "games": [
         {
           "gid": "2021052167",
@@ -294,7 +288,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -303,7 +297,7 @@
     {
       "date": "2026-11-29",
       "display": "11월 29일 (일)",
-      "is_today": false,
+      "is_today": true,
       "games": [
         {
           "gid": "2021052168",
@@ -314,7 +308,7 @@
           "status": "19:05 시작 · 선발 예고",
           "state": "pre",
           "start": "19:05",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -340,7 +334,7 @@
           "status": "13:05 시작",
           "state": "pre",
           "start": "13:05",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -360,7 +354,7 @@
           "status": "13:05 시작",
           "state": "pre",
           "start": "13:05",
-          "venue": "가요시",
+          "venue": "嘉義市",
           "venue_jp": "嘉義市",
           "series": ""
         }
@@ -380,7 +374,7 @@
           "status": "19:05 시작",
           "state": "pre",
           "start": "19:05",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -391,6 +385,39 @@
       "display": "12월 4일 (금)",
       "is_today": false,
       "games": []
+    },
+    {
+      "date": "2026-12-05",
+      "display": "12월 5일 (토)",
+      "is_today": false,
+      "games": [
+        {
+          "gid": "2021052172",
+          "home": "未定",
+          "away": "未定",
+          "score_home": "",
+          "score_away": "",
+          "status": "13:05 시작",
+          "state": "pre",
+          "start": "13:05",
+          "venue": "アジア太平洋",
+          "venue_jp": "アジア太平洋",
+          "series": ""
+        },
+        {
+          "gid": "2021052173",
+          "home": "未定",
+          "away": "未定",
+          "score_home": "",
+          "score_away": "",
+          "status": "19:05 시작",
+          "state": "pre",
+          "start": "19:05",
+          "venue": "アジア太平洋",
+          "venue_jp": "アジア太平洋",
+          "series": ""
+        }
+      ]
     }
   ]
 }

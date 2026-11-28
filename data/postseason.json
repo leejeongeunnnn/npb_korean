@@ -278,13 +278,13 @@
   ],
   "live": [
     {
-      "stage": "아시아 윈터리그",
+      "stage": "アジアウインターリーグ",
       "home": "NPB選抜",
-      "away": "KBO選抜",
-      "score_home": "7",
-      "score_away": "6",
-      "status": "경기 종료",
-      "venue": "아시아 태평양"
+      "away": "台湾山林",
+      "score_home": "",
+      "score_away": "",
+      "status": "선발 예고",
+      "venue": "アジア太平洋"
     }
   ]
 }
