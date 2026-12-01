@@ -52,7 +52,7 @@
           "status": "경기 취소(우천 등)",
           "state": "cancel",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -78,7 +78,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -104,7 +104,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -124,7 +124,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -144,7 +144,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -164,7 +164,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "가요시",
+          "venue": "嘉義市",
           "venue_jp": "嘉義市",
           "series": ""
         }
@@ -184,7 +184,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "가요시",
+          "venue": "嘉義市",
           "venue_jp": "嘉義市",
           "series": ""
         }
@@ -204,7 +204,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "가요시",
+          "venue": "嘉義市",
           "venue_jp": "嘉義市",
           "series": ""
         }
@@ -230,7 +230,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "가요시",
+          "venue": "嘉義市",
           "venue_jp": "嘉義市",
           "series": ""
         }
@@ -250,7 +250,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -276,7 +276,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -296,7 +296,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -318,11 +318,11 @@
           "home": "台湾海洋",
           "away": "NPB選抜",
           "score_home": "0",
-          "score_away": "0",
-          "status": "5회초 진행 중",
-          "state": "live",
+          "score_away": "5",
+          "status": "경기 종료",
+          "state": "final",
           "start": "",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -339,10 +339,10 @@
           "away": "中華民国大学スポーツ総会",
           "score_home": "",
           "score_away": "",
-          "status": "13:05 시작",
+          "status": "13:05 시작 · 선발 예고",
           "state": "pre",
           "start": "13:05",
-          "venue": "가요시",
+          "venue": "嘉義市",
           "venue_jp": "嘉義市",
           "series": ""
         }
@@ -362,7 +362,7 @@
           "status": "19:05 시작",
           "state": "pre",
           "start": "19:05",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -388,7 +388,7 @@
           "status": "13:05 시작",
           "state": "pre",
           "start": "13:05",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         },
@@ -401,7 +401,7 @@
           "status": "19:05 시작",
           "state": "pre",
           "start": "19:05",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -421,7 +421,7 @@
           "status": "13:05 시작",
           "state": "pre",
           "start": "13:05",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         },
@@ -434,7 +434,7 @@
           "status": "19:05 시작",
           "state": "pre",
           "start": "19:05",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
@@ -454,7 +454,7 @@
           "status": "13:05 시작",
           "state": "pre",
           "start": "13:05",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         },
@@ -467,7 +467,7 @@
           "status": "19:05 시작",
           "state": "pre",
           "start": "19:05",
-          "venue": "아시아 태평양",
+          "venue": "アジア太平洋",
           "venue_jp": "アジア太平洋",
           "series": ""
         }
