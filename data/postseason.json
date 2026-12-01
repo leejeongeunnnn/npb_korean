@@ -281,9 +281,9 @@
       "stage": "아시아 윈터리그",
       "home": "台湾海洋",
       "away": "NPB選抜",
-      "score_home": "",
-      "score_away": "",
-      "status": "선발 예고",
+      "score_home": "0",
+      "score_away": "0",
+      "status": "5회초 진행 중",
       "venue": "아시아 태평양"
     }
   ]
