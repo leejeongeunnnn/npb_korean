@@ -278,13 +278,13 @@
   ],
   "live": [
     {
-      "stage": "アジアウインターリーグ",
-      "home": "台湾海洋",
-      "away": "NPB選抜",
-      "score_home": "0",
-      "score_away": "5",
-      "status": "경기 종료",
-      "venue": "アジア太平洋"
+      "stage": "아시아 윈터리그",
+      "home": "NPB選抜",
+      "away": "中華民国大学スポーツ総会",
+      "score_home": "",
+      "score_away": "",
+      "status": "선발 예고",
+      "venue": "가요시"
     }
   ]
 }
