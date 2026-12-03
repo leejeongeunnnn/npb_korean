@@ -281,9 +281,9 @@
       "stage": "아시아 윈터리그",
       "home": "NPB選抜",
       "away": "台湾山林",
-      "score_home": "",
-      "score_away": "",
-      "status": "선발 예고",
+      "score_home": "6",
+      "score_away": "3",
+      "status": "경기 종료",
       "venue": "아시아 태평양"
     }
   ]
