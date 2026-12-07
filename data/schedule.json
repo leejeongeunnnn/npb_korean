@@ -3,26 +3,6 @@
   "days_fwd": 6,
   "days": [
     {
-      "date": "2026-11-14",
-      "display": "11월 14일 (토)",
-      "is_today": false,
-      "games": [
-        {
-          "gid": "2021052155",
-          "home": "台湾山林",
-          "away": "NPB選抜",
-          "score_home": "",
-          "score_away": "",
-          "status": "경기 취소(우천 등)",
-          "state": "cancel",
-          "start": "",
-          "venue": "아시아태평양국제야구장",
-          "venue_jp": "アジア太平洋国際野球場",
-          "series": ""
-        }
-      ]
-    },
-    {
       "date": "2026-11-15",
       "display": "11월 15일 (일)",
       "is_today": false,
@@ -407,7 +387,7 @@
     {
       "date": "2026-12-07",
       "display": "12월 7일 (월)",
-      "is_today": true,
+      "is_today": false,
       "games": [
         {
           "gid": "2021052174",
@@ -440,7 +420,7 @@
     {
       "date": "2026-12-08",
       "display": "12월 8일 (화)",
-      "is_today": false,
+      "is_today": true,
       "games": [
         {
           "gid": "2021052174",
@@ -605,6 +585,39 @@
     {
       "date": "2026-12-13",
       "display": "12월 13일 (일)",
+      "is_today": false,
+      "games": [
+        {
+          "gid": "2021052174",
+          "home": "JABA選抜",
+          "away": "台湾山林",
+          "score_home": "9",
+          "score_away": "0",
+          "status": "경기 종료",
+          "state": "final",
+          "start": "",
+          "venue": "아시아태평양국제야구장",
+          "venue_jp": "アジア太平洋国際野球場",
+          "series": ""
+        },
+        {
+          "gid": "2021052175",
+          "home": "NPB選抜",
+          "away": "台湾海洋",
+          "score_home": "2",
+          "score_away": "3",
+          "status": "경기 종료",
+          "state": "final",
+          "start": "",
+          "venue": "아시아태평양국제야구장",
+          "venue_jp": "アジア太平洋国際野球場",
+          "series": ""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "display": "12월 14일 (월)",
       "is_today": false,
       "games": [
         {
