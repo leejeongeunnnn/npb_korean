@@ -3,26 +3,6 @@
   "days_fwd": 6,
   "days": [
     {
-      "date": "2026-11-19",
-      "display": "11월 19일 (목)",
-      "is_today": false,
-      "games": [
-        {
-          "gid": "2021052159",
-          "home": "KBO選抜",
-          "away": "NPB選抜",
-          "score_home": "0",
-          "score_away": "16",
-          "status": "경기 종료",
-          "state": "final",
-          "start": "",
-          "venue": "아시아태평양국제야구장",
-          "venue_jp": "アジア太平洋国際野球場",
-          "series": ""
-        }
-      ]
-    },
-    {
       "date": "2026-11-20",
       "display": "11월 20일 (금)",
       "is_today": false,
@@ -365,13 +345,13 @@
     {
       "date": "2026-12-12",
       "display": "12월 12일 (토)",
-      "is_today": true,
+      "is_today": false,
       "games": []
     },
     {
       "date": "2026-12-13",
       "display": "12월 13일 (일)",
-      "is_today": false,
+      "is_today": true,
       "games": []
     },
     {
@@ -401,6 +381,12 @@
     {
       "date": "2026-12-18",
       "display": "12월 18일 (금)",
+      "is_today": false,
+      "games": []
+    },
+    {
+      "date": "2026-12-19",
+      "display": "12월 19일 (토)",
       "is_today": false,
       "games": []
     }
