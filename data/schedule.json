@@ -3,12 +3,6 @@
   "days_fwd": 6,
   "days": [
     {
-      "date": "2026-11-24",
-      "display": "11월 24일 (화)",
-      "is_today": false,
-      "games": []
-    },
-    {
       "date": "2026-11-25",
       "display": "11월 25일 (수)",
       "is_today": false,
@@ -295,13 +289,13 @@
     {
       "date": "2026-12-17",
       "display": "12월 17일 (목)",
-      "is_today": true,
+      "is_today": false,
       "games": []
     },
     {
       "date": "2026-12-18",
       "display": "12월 18일 (금)",
-      "is_today": false,
+      "is_today": true,
       "games": []
     },
     {
@@ -331,6 +325,12 @@
     {
       "date": "2026-12-23",
       "display": "12월 23일 (수)",
+      "is_today": false,
+      "games": []
+    },
+    {
+      "date": "2026-12-24",
+      "display": "12월 24일 (목)",
       "is_today": false,
       "games": []
     }
