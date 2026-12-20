@@ -3,12 +3,6 @@
   "days_fwd": 6,
   "days": [
     {
-      "date": "2026-11-27",
-      "display": "11월 27일 (금)",
-      "is_today": false,
-      "games": []
-    },
-    {
       "date": "2026-11-28",
       "display": "11월 28일 (토)",
       "is_today": false,
@@ -22,7 +16,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양 국제 야구장",
+          "venue": "아시아태평양국제야구장",
           "venue_jp": "アジア太平洋国際野球場",
           "series": ""
         }
@@ -42,7 +36,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양 국제 야구장",
+          "venue": "아시아태평양국제야구장",
           "venue_jp": "アジア太平洋国際野球場",
           "series": ""
         }
@@ -68,7 +62,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양 국제 야구장",
+          "venue": "아시아태평양국제야구장",
           "venue_jp": "アジア太平洋国際野球場",
           "series": ""
         }
@@ -88,7 +82,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "자이시 야구장",
+          "venue": "가요시 봉구장",
           "venue_jp": "嘉義市棒球場",
           "series": ""
         }
@@ -108,7 +102,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양 국제 야구장",
+          "venue": "아시아태평양국제야구장",
           "venue_jp": "アジア太平洋国際野球場",
           "series": ""
         }
@@ -134,7 +128,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양 국제 야구장",
+          "venue": "아시아태평양국제야구장",
           "venue_jp": "アジア太平洋国際野球場",
           "series": ""
         },
@@ -147,7 +141,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양 국제 야구장",
+          "venue": "아시아태평양국제야구장",
           "venue_jp": "アジア太平洋国際野球場",
           "series": ""
         }
@@ -167,7 +161,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양 국제 야구장",
+          "venue": "아시아태평양국제야구장",
           "venue_jp": "アジア太平洋国際野球場",
           "series": ""
         },
@@ -180,7 +174,7 @@
           "status": "경기 종료",
           "state": "final",
           "start": "",
-          "venue": "아시아 태평양 국제 야구장",
+          "venue": "아시아태평양국제야구장",
           "venue_jp": "アジア太平洋国際野球場",
           "series": ""
         }
@@ -267,13 +261,13 @@
     {
       "date": "2026-12-20",
       "display": "12월 20일 (일)",
-      "is_today": true,
+      "is_today": false,
       "games": []
     },
     {
       "date": "2026-12-21",
       "display": "12월 21일 (월)",
-      "is_today": false,
+      "is_today": true,
       "games": []
     },
     {
@@ -303,6 +297,12 @@
     {
       "date": "2026-12-26",
       "display": "12월 26일 (토)",
+      "is_today": false,
+      "games": []
+    },
+    {
+      "date": "2026-12-27",
+      "display": "12월 27일 (일)",
       "is_today": false,
       "games": []
     }
