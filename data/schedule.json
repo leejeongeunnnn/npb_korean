@@ -3,26 +3,6 @@
   "days_fwd": 6,
   "days": [
     {
-      "date": "2026-12-02",
-      "display": "12월 2일 (수)",
-      "is_today": false,
-      "games": [
-        {
-          "gid": "2021052170",
-          "home": "NPB選抜",
-          "away": "中華民国大学スポーツ総会",
-          "score_home": "5",
-          "score_away": "1",
-          "status": "경기 종료",
-          "state": "final",
-          "start": "",
-          "venue": "가요시 봉구장",
-          "venue_jp": "嘉義市棒球場",
-          "series": ""
-        }
-      ]
-    },
-    {
       "date": "2026-12-03",
       "display": "12월 3일 (목)",
       "is_today": false,
@@ -225,13 +205,13 @@
     {
       "date": "2026-12-25",
       "display": "12월 25일 (금)",
-      "is_today": true,
+      "is_today": false,
       "games": []
     },
     {
       "date": "2026-12-26",
       "display": "12월 26일 (토)",
-      "is_today": false,
+      "is_today": true,
       "games": []
     },
     {
@@ -261,6 +241,12 @@
     {
       "date": "2026-12-31",
       "display": "12월 31일 (목)",
+      "is_today": false,
+      "games": []
+    },
+    {
+      "date": "2027-01-01",
+      "display": "1월 1일 (금)",
       "is_today": false,
       "games": []
     }
