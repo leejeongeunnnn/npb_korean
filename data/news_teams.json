@@ -1,233 +1,154 @@
 {
-  "요미우리 자이언츠": [
-    {
-      "title": "NPB 주니어 토너먼트 개막… 요미우리는 4-3에서 오릭스에 역전승",
-      "summary": "요미우리 자이언츠 관련 — 경기 결과와 주요 선수 활약, 포스트시즌 판도를 다룬 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtU0xYaTV5eXdvOVBTNDVhLTUwbXBHNkxMNDlENVlOa2lZV2V0UE0yRm9JaWVWa1FMdDZVMUd4UlBaOW5iNG0yZDJzZl93NzlCaHl5SGlnUlk3MlpWemFSZTZEeHhHUkhlaDdPX3Rxc1dNRUJmQUdhSjBQRQ?oc=5",
-      "time": "어제 19:30",
-      "is_today": false,
-      "media": "요미우리신문",
-      "team": "요미우리 자이언츠",
-      "color": "#F97316",
-      "category": "🏆 포스트시즌 & 경기"
-    },
-    {
-      "title": "스가노 토모유키의 요미우리 복귀 해외 미디어에서도 충격받는 「장애는 아무것도 없었다」(2026년 12월 26일 게재)",
-      "summary": "요미우리 자이언츠 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKMHhOaXo3V1N0b2pHc3ZtbGhvckVnX0toTVFSTjNVbW45cVJXLW1LZmpXN3BVRzdjNUxGbFRnYnFfN2FJRVhyNVlGRi0zRWxuRVVMYWNEdlF5VXdUb3c?oc=5",
-      "time": "어제 19:26",
-      "is_today": false,
-      "media": "라이브 도어 뉴스",
-      "team": "요미우리 자이언츠",
-      "color": "#F97316",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "요미우리·몬와키가 야구 교실에 참가, 초중학생에게 조언",
-      "summary": "요미우리 자이언츠 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTRUQtczVlUWxlQTNQMEJNRzVBN2Rzb2dqb1pyWGhjVEtTRkFKMnVHVmE1TzU2NzlLRFFJclFqVnFfZ0VQeGdmYmp5RkI2dlJScGNHUk9JX05KSzNOQktNMEw4bHJIa1hKWFlR?oc=5",
-      "time": "어제 18:07",
-      "is_today": false,
-      "media": "요미우리신문",
-      "team": "요미우리 자이언츠",
-      "color": "#F97316",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "프로야구 12구단·총세 24명의 현역 선수가 스튜디오 대집결! 일본 일련패의 소프트뱅크에 타구단이 “토크”로 리벤지 선언! ? 신체제·요미우리의 앙천 오퍼＆한신의 폭소 사우나 비화 등 금단의 뒷 이야기가 가득!",
-      "summary": "요미우리 자이언츠 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wdDlDSzlLUE1JbUthbUFmUjg5N2lzWjdsNGVVX2hMUnd5UDhFMmN3NFYzQk9MZDBkRmxLLXdNd1ZXVzk2RUxScl82RVU2SE1yU283OWJyOTdZbkRDcUhv?oc=5",
-      "time": "어제 18:00",
-      "is_today": false,
-      "media": "후지 TV",
-      "team": "요미우리 자이언츠",
-      "color": "#F97316",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "우승은 「자이언츠」한신OB도리타니 케이씨가 내 시즌 페넌트레이스를 재빨리 예상 한신의 리그 3연패는…",
-      "summary": "요미우리 자이언츠 관련 — 경기 결과와 주요 선수 활약, 포스트시즌 판도를 다룬 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbXJzRVpXX1dwNlVMcHB6SElzU3FER1RuOFAxSW9YaTM0ZW5wYlFfUWUxdzNCdG1fWUdTaU1pd1NtNEZfNGtrYTRoSG0teFpQc0x3WTRGVnJMOGktUWt6d2Y1blZtVlVidXlqcXFwTEx1UnktbXBhcXU3d0E5bkdzTVU4NHRJRk9Sak1lemNn?oc=5",
-      "time": "어제 17:57",
-      "is_today": false,
-      "media": "야후 뉴스",
-      "team": "요미우리 자이언츠",
-      "color": "#F97316",
-      "category": "🏆 포스트시즌 & 경기"
-    }
-  ],
+  "요미우리 자이언츠": [],
   "한신 타이거스": [
     {
-      "title": "경기 일정 / 대전 조합 | NPB12 구단 주니어 토너먼트 KONAMI CUP 2026",
+      "title": "[달콤달콤] 전 세키모토 켄타로, 투자난 뒤 활동 재개…강연에서 뭐라고 말할까? 야구 수업에서 아이들을 만날 수 있나요?",
       "summary": "한신 타이거스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRdFZqRHRMajh2SEN6dXVJUDF4Q3JPT2FZMWlZQXRrOGVzOWRvTU9fc2xyZVhRajFSU1F3NEY2cGVDZmoybjQ0c1g3T0VEUQ?oc=5",
-      "time": "오늘 00:46",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1clpSTkV4VVdZRXBGazhPcFhMbkJEX2pJeldFYUFyaFRCNXdkWjhYN2ltSVB3SmhiS0FvaGNmYmpQbV9vNU9UV205XzFxbXpmOG13cnhIQ3dVSExXRVloaUZkeUQzOEk4a1doS2F1dVF2ZVE0dUE?oc=5",
+      "time": "오늘 05:00",
       "is_today": true,
-      "media": "NPB 공식",
+      "media": "산케이스포츠",
       "team": "한신 타이거스",
       "color": "#EAB308",
       "category": "📰 구단 소식"
     },
     {
-      "title": "'호랑이 번 25시' 호랑이 전사도 '주목' 아리마 기념 ⑯ 골리앗",
+      "title": "한신·타테이시 마사히로, 대증량 보디로 삼루 레귤러 탈취",
       "summary": "한신 타이거스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQlA4eFRTNENKa3M3X1pUa21TdWxDc042bVRNN1JSbFZ5WWxsOEZiYW96YWVkRVpMUi1PX0huYzY2WXRLUkdKR3E2VGZIRHRyek05Z2w2azc3bzI4RU1vcmRkWmtrWTRzZGtBREllemp0Q2NXVzJDWGQ4THQzYjFOc0NLVFBtTWtodDI2LUFKdzVEZk9CSjlueXFWZHdCQjDSAZ8BQVVfeXFMTUJQOHhUUzRDSmtzN19aVGttU3VsQ3NONm1UTTdSUmxWeVlsbDhGYmFvemFlZEVaTFItT19IbmM2Nll0S1JHSkdxNlRmSER0cnpNOWdsNms3N28yOEVNb3JkZFpra1k0c2RrQURJZXpqdENjV1cyQ1hkOEx0M2IxTnNDS1RQbU1raHQyNi1BSnc1RGZPQko5bnlxVmR3QkIw?oc=5",
-      "time": "어제 23:00",
-      "is_today": false,
-      "media": "d 메뉴 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54dUtmSjdvczRrOWVHdjhBMGFiZENlTHloSlRWUlVFYTNIRkdhNWR3VXp2YlFxNTBCTWxnZlNwWVQ5WGpEUTcxWjM1QVd1ODBYeHQySkpOUnBjV2pDVFY1N2JJcVlCTERLRzF3cHNmUmdhQ3ktb1E?oc=5",
+      "time": "오늘 05:00",
+      "is_today": true,
+      "media": "산케이스포츠",
       "team": "한신 타이거스",
       "color": "#EAB308",
       "category": "📰 구단 소식"
     },
     {
-      "title": "곧 \"지배하 승격\"도! ? 한신, 즉 1군 전력이 될 수 있는 후보[3] DH제로 레귤러 부상도! ? 독립 L18발 장거리포",
+      "title": "한신 도라 6 고시카와 & 육성 1위 야마시타 “칸다이 콤비” 14년 우메노-이와사다, 이와사키 이후의 신인 배터리 별에",
       "summary": "한신 타이거스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iSW5TeC1aWV9aNkdNejZNVzFmVkpmMFJqZ3RIVnNrQ3Z1TkZ4TW53V0N0TXJlRlJyUGJrRTBDYXhNaTlMdmIwT3RRdFlsMzVIYlA4M2I5M1QzSERjcWItQTV6azBXTmN3OTRfVTVTTDM5dUdEWWNiaFFpNUFPczA?oc=5",
-      "time": "어제 20:02",
-      "is_today": false,
-      "media": "야후 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MeVlZaldhY1NTbFppaWY3TGd1UjBWTkpPMmdoTGZ3T2xNbWtvbGVMbnhOOVZhSXA0aHhvc2lhOHQ4R2NyVEw5V09XNmt2MzlXWjJrMzFVSWlSMXQyUjlJZGNfelAyaEotREE?oc=5",
+      "time": "오늘 05:00",
+      "is_today": true,
+      "media": "데일리스포츠",
       "team": "한신 타이거스",
       "color": "#EAB308",
       "category": "📰 구단 소식"
     },
     {
-      "title": "우승은 ‘자이언츠’ 한신OB 토리타니 케이씨가 내 시즌 페넌트레이스를 재빨리 예상 한신의 리그 3연패는…",
+      "title": "한신·타카하시 하루카 일본 S에서 오릭스·톤구와 정면 승부 “다시 한번이라든지 몇번이라도” 아대 후배의 복귀심 기다림",
       "summary": "한신 타이거스 관련 — 경기 결과와 주요 선수 활약, 포스트시즌 판도를 다룬 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GUml6S2lBX1dHWk9LZlBBTGlxa3hSOU02LUk5bEh2OGZVQWxZMl9LbkNlZjhZcTZhNVBrYXo3Q2RzQWNCQ1d2Wl9SWDRIcS1NWVJxWlpabksycTZSZ3hDSW8wT0ZwLTdEUWVTMzYtU3dQOVpaMVh1ajBrRnY?oc=5",
-      "time": "어제 18:24",
-      "is_today": false,
-      "media": "코코카라넥스트",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbTA1WnFKUkJXWDk1dVV5eEIwU1hPZl82N29NTDB6T2tNTC1IbHdRZmhkdGIxZ1BJVk1tV3otaU9jZ3dXcHI2eUlkY19OMWN4WUY1YUJjdnlzQXNwZUk4R3RrUm9PTFpVclE?oc=5",
+      "time": "오늘 05:00",
+      "is_today": true,
+      "media": "데일리스포츠",
       "team": "한신 타이거스",
       "color": "#EAB308",
       "category": "🏆 포스트시즌 & 경기"
     },
     {
-      "title": "오(우마)에서 미(히츠지)에, 츠텐카쿠에서 항례의 「간지 인계식」 전한신·이토이 카오오씨와 프리아나 케이마 요카씨, 다자레 입상에서 배턴(주간 오사카 일일 신문)",
+      "title": "한신・타테이시",
       "summary": "한신 타이거스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1aeE1TQ2ZOYndXNlZJdldJRjJDYTFIRmF5TTV1S3R6TFhWcEVTSHlMdERmcmZVOVZ3WHhOeExkTmVtUmdQVzVRcWdxTzlOZw?oc=5",
-      "time": "어제 18:12",
-      "is_today": false,
-      "media": "그노시",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83RVBsaFVjdHJoTXh2T0JJOXJEVWhia0NMMTV1czlMWFduX2dfZjk2VGExMFNNYjh6STVxbFNXbVZaRVEwM1gxd290NTlLc0VrNlRtc3ZzTVJNcVZCOE8tZ3dGZEVfVUhQNVE?oc=5",
+      "time": "오늘 05:00",
+      "is_today": true,
+      "media": "데일리스포츠",
       "team": "한신 타이거스",
       "color": "#EAB308",
       "category": "📰 구단 소식"
     }
   ],
-  "주니치 드래곤즈": [
-    {
-      "title": "[아리마 기념·요시다 미노루씨 예상] 우회전 적성과 일순간의 다리를 평가해 외국말로 첫 참전 골리앗 본명 상대는 크로와 듀놀",
-      "summary": "주니치 드래곤즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qM0diTWFZZG1GbGZzT3JvRGdEQndDYnVqdnJ1SWZVbER0MFZZdHNuUXNOYW1qT093SGdRVVhTYkRaQUxDTFFrQmxrZy11VENsWWlHYg?oc=5",
-      "time": "오늘 00:00",
-      "is_today": true,
-      "media": "주니치 신문 웹",
-      "team": "주니치 드래곤즈",
-      "color": "#3B82F6",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "주니치는 전력외 선수의 신천지가 잇달아 결정! 「프로야구 전력외 통고」에 출연하는 치노 나오토의 거취는 어떻게 된다? ｜기사 일람",
-      "summary": "주니치 드래곤즈 관련 — 전력외 통고, 은퇴, FA·트레이드 등 선수단 이동 소식입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaWUUwV0t6YTBNNHZIWDFOZUJ1UDN2VHdpSlNTYXVXUExXWWVkRGRpZ1EzaFdRdjBZcmpqbU1RSThpY3BHb0hsTE1wLUpnVE5lZ1E?oc=5",
-      "time": "어제 23:42",
-      "is_today": false,
-      "media": "고교야구닷컴",
-      "team": "주니치 드래곤즈",
-      "color": "#3B82F6",
-      "category": "📋 전력외·은퇴·이적"
-    },
-    {
-      "title": "주니치·이시카와 코야, “후회는 없다” 굽은 채로 오른손 가운데 손가락에 담은 각오…",
-      "summary": "주니치 드래곤즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnOHVQRUJnbVprNmlvNVlzM0phUUJ2blJTa1FWcFFuN2F3YmpKRHFLVmVselY3dUc5OFdNd0tZQ1ZKZzdGZWhLTzd2ZU1SM0tieGJjRQ?oc=5",
-      "time": "어제 22:20",
-      "is_today": false,
-      "media": "주니치 신문 웹",
-      "team": "주니치 드래곤즈",
-      "color": "#3B82F6",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "드래곤즈 2군 본거지의 이전처, 최종 후보지는 4자치체. 결정자는 액세스? 아니면···? #전문토피",
-      "summary": "주니치 드래곤즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON1UwUHptOFlnWURwM3M4QnY3MHNTaHZuUFJnS1FJSXhiOTJqZjBzMjllUWI4Yl9fMjVyTnRTOGFadnl5NlVJRi1lTDZaUzN0cmNSWHpVOEQ5TzJHcXhaTS0yUk55VmVYX1NXbVhhalBEMEhjREJkMjFFMUdKN0dJNk93SExPUXhE?oc=5",
-      "time": "어제 22:00",
-      "is_today": false,
-      "media": "야후 뉴스",
-      "team": "주니치 드래곤즈",
-      "color": "#3B82F6",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "주니치・마츠야마 신야「해보지 않으면 모르는 시도입니다만…」봄의 이탈 방지에 고향・아오모리에서 극한 트레이닝! 기어의 너무 올려 피해 만전 마무리에 도전:주니치 스포츠·도쿄 주니치 스포츠",
-      "summary": "주니치 드래곤즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhTDBlNDQzS01QQk5LSEZmLWxhdV9MUTJmbTEtNE5QZjhmTHplX2FVZWR1ck9IX2VHcURnVzd6ZWkxbzdSb2txUUgtSmhwNUNKQTJpRw?oc=5",
-      "time": "어제 21:45",
-      "is_today": false,
-      "media": "주니치 신문 웹",
-      "team": "주니치 드래곤즈",
-      "color": "#3B82F6",
-      "category": "📰 구단 소식"
-    }
-  ],
+  "주니치 드래곤즈": [],
   "요코하마 DeNA 베이스타스": [
     {
-      "title": "이미지4/5＞\"하마의 번장\"일 미우라 다이스케를 만날 수 있다! 요코하마 DeNA 베이스타스 응원 이벤트를 「라라포토 쇼난 히라츠카」에서 개최",
+      "title": "고소 상대에게 2HR… 상대 벤치에 「혐미」의 손짓 나중에 알게 된 명장의 분노 「무슨 일」",
       "summary": "요코하마 DeNA 베이스타스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QT0RBenFLdGt3dFpIQWx0cUM3ODBBSnBxbm5UUUMwaTRvdDU0eEpqNHJFcFFEekl0V28wVjRiNjV3RnExdW9WX05JejZLeVV3eDc3dF9QRnZ3dXRycldUOWh3aEV5WmR2OVE?oc=5",
-      "time": "어제 23:32",
-      "is_today": false,
-      "media": "워커플라스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tWXdxOUJmVFRkd21IRVhJQjdFX2hmc0x2LTRMU0RKenNXYlpFWEdaUXpjdmxmczhoYUhNTzNIRk42TFNEOFRMV3BIUDJHZ3o4TzgzRDdBOEc?oc=5",
+      "time": "오늘 05:10",
+      "is_today": true,
+      "media": "풀카운트",
       "team": "요코하마 DeNA 베이스타스",
       "color": "#2563EB",
       "category": "📰 구단 소식"
     },
     {
-      "title": "이미지 4/5＞요코하마 DeNA 베이스타스, “하마의 번장” 부활 기념 기획! 헤세이 마지막 ●●번장은 누구다! <WEB 특별편",
+      "title": "DeNA 담당 기자가 선택한 2026년 10대 뉴스 신경이 쓰이는 1위는?",
       "summary": "요코하마 DeNA 베이스타스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0UEdpRVdJcmx6TVpqOFowcUFNdHRybGlDck54YlIyaEdFVnppQTJ2cVVfZHNlSl9SMlEyeWs2eHdmdXZmcGpUaHBELUtuZGhZTmxDU09uYzNZOXUyTEdfOWpheGxyNWxiUS04MndobVV5RUt3NlpLUlVpRFM?oc=5",
-      "time": "어제 23:23",
-      "is_today": false,
-      "media": "워커플라스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TOUZoZWx2UWk4cXllWkx2RjBIRmVkTGxhekpOLWFsLVp1TEkxQko2aGZhQ3F4dEtyQm9pNFhsZy1rQmc5NlB0eVBJVDZRZS05UENyNlViZEpXUEcyaFZLM2phWF9MZmR6ci1LeWJERHFWc2tXTmtfSQ?oc=5",
+      "time": "오늘 05:00",
+      "is_today": true,
+      "media": "카나로코",
       "team": "요코하마 DeNA 베이스타스",
       "color": "#2563EB",
       "category": "📰 구단 소식"
     },
     {
-      "title": "이미지 2/11> 인기 야구 선수의 사복을 체크! 요코하마 DeNA 베이스타스, 미시마 카즈키 선수 & 이토 미츠 선수",
-      "summary": "요코하마 DeNA 베이스타스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGUGFDajdLQWJ0OGgyY0dpdUFCZ3l4MEtJU3RPTFVPa25kQXo3a1pWZGwyNk0zWFR0Vzh0LThiel9ZR3N0Q0YzUnUzVXZUTUpYdHZuenhmc0dNOW1GNmpYdUlEUGc3NlByakUwTkFZMzZJMExfNVJXazNmaw?oc=5",
-      "time": "어제 23:08",
-      "is_today": false,
-      "media": "워커플라스",
-      "team": "요코하마 DeNA 베이스타스",
-      "color": "#2563EB",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "요코하마 DeNA 베이스타스 열렬 Re LIVE 연월 SP(정보·와이드 쇼)",
-      "summary": "요코하마 DeNA 베이스타스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhTGtaa2FtRmpzd2pSVkxHdzY0Zm9DWjFjSVh2ckxfVm9qa3VxRUdBWHJLTllVT0Rqa0NBaHRoVFpBczhrWDJlOW1Tek0?oc=5",
-      "time": "어제 22:15",
-      "is_today": false,
-      "media": "WEB 더 텔레비전",
-      "team": "요코하마 DeNA 베이스타스",
-      "color": "#2563EB",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "[요코하마 DeNA 베이스타스 2018 대특집] 다나카 켄지로 선수가 말하는 이번 시즌의 맹세~동영상 코멘트~",
+      "title": "[요코하마 DeNA 베이스타스 2018대 특집] 쿠라모토 토시히코 선수가 말하는 이번 시즌의 맹세~동영상 코멘트~",
       "summary": "요코하마 DeNA 베이스타스 관련 — 선수·지도자의 인터뷰와 발언을 정리한 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DQ1NJMzNyZTJKWmdqRnZXV3RsWGtoYlpmVFNzdV9xWWpDb3hObTFhaDdseW5TWHVzd2x6UlNKS2RuRWFIRy00Nkw3S0hYOF9hUHRWMEg3MVdHcThqeTJ2RTNWNFFRaFhrZFNReW9TTzNrSTI0TnVZREl0TQ?oc=5",
-      "time": "어제 22:00",
-      "is_today": false,
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04amgxbW1IcUpEVWFYNUtTakl1NUNjNS1MM1RQR2pZY2toRHJVUnk5dmUxSHhvMUxCM0xMU3UwY2FCSkNUNDEtVmF1ZlN0MXdHalhyV3FyX2VLaV9rSEpHckdYZTlNTng1T0UydlU0LXhCeUo0dUtQdHVJTQ?oc=5",
+      "time": "오늘 02:26",
+      "is_today": true,
       "media": "워커플라스",
       "team": "요코하마 DeNA 베이스타스",
       "color": "#2563EB",
       "category": "🎙 인터뷰 & 코멘트"
+    },
+    {
+      "title": "<이미지 6/7>요코하마 DeNA 베이스타스, 시바타 류타쿠 선수에게 프라이빗에 대해 질문!",
+      "summary": "요코하마 DeNA 베이스타스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OV0YtTUIwRXMycEdUM2dlMXNjeHRQcDRnOFdnbm4tajZScEJkZ1pUR09JSGc4cWxXUGR1bVdmTUR3cmxUNnRaaVgyc3laOUpQMkhWVDkwVElORHBSR3VFT0VkcUhkTmZ4a1FicVJNeVhzS1pINnVONkdKa2M?oc=5",
+      "time": "오늘 02:24",
+      "is_today": true,
+      "media": "워커플라스",
+      "team": "요코하마 DeNA 베이스타스",
+      "color": "#2563EB",
+      "category": "📰 구단 소식"
+    },
+    {
+      "title": "<이미지 11/11>요코하마 DeNA 베이스타스의 18년도 신인 선수에 주목",
+      "summary": "요코하마 DeNA 베이스타스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EcXhJN3h4Rzh4WXE1QnltZUtZUmtTNHZjeGxEZ3ZER050aFFKb2Y0MEtlY2kwMUdnZFBSUmVtd3lyY1FyNVFRRl9XNk43YTlvRGVNTVFnQWw0R3NEWUN4TjhBbnFSZmdiNC1jSWxTTmhyXzhyMExkQ0QwMA?oc=5",
+      "time": "오늘 01:44",
+      "is_today": true,
+      "media": "워커플라스",
+      "team": "요코하마 DeNA 베이스타스",
+      "color": "#2563EB",
+      "category": "📰 구단 소식"
     }
   ],
   "야쿠르트 스왈로스": [
+    {
+      "title": "고소 상대에게 2HR… 상대 벤치에 「혐미」의 손짓 나중에 알게 된 명장의 분노 「무슨 일」",
+      "summary": "야쿠르트 스왈로스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tWXdxOUJmVFRkd21IRVhJQjdFX2hmc0x2LTRMU0RKenNXYlpFWEdaUXpjdmxmczhoYUhNTzNIRk42TFNEOFRMV3BIUDJHZ3o4TzgzRDdBOEc?oc=5",
+      "time": "오늘 05:10",
+      "is_today": true,
+      "media": "풀카운트",
+      "team": "야쿠르트 스왈로스",
+      "color": "#475569",
+      "category": "📰 구단 소식"
+    },
+    {
+      "title": "야쿠르트·야마노 타이치, 후배의 한신·타테이시와의 대전 열망 “가능한 한 스트레이트로 승부하고 싶다”",
+      "summary": "야쿠르트 스왈로스 관련 — 경기 결과와 주요 선수 활약, 포스트시즌 판도를 다룬 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zWUZDWFhPeVFSM2U0ZHBjT2g5Zk1hWGxDMTU4bmdkR2xpMlFWTFlnVXdIWWhUTmlQWEtaMEt2R2VmYUlNQ0MyS0xJYkdtRDdzb3EtWGNNLThNWXEwNnZKcEFDaUlIc2gyc2FfRGdxdE5BNUVfdXc?oc=5",
+      "time": "오늘 05:00",
+      "is_today": true,
+      "media": "산케이스포츠",
+      "team": "야쿠르트 스왈로스",
+      "color": "#475569",
+      "category": "🏆 포스트시즌 & 경기"
+    },
+    {
+      "title": "야쿠르트·이케야마 타카히로 감독, 내시기는 전 포지션 백지 개막 스타멘은 “아직 빠르다”",
+      "summary": "야쿠르트 스왈로스 관련 — 감독·코치진 인사와 선임·퇴임 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rR1BoRTNaWEVsRU1rTF9EZDZja0dLaEhkUEs4aWRsWjF3OVVrWEdQWXFQSFpyZEltd1QzeDdPWEJHb1NMdWM1MlVUUFliaUVaMlFKUzFUdjNFSGxTREZING9RdkxINVhNM0R1RjJ2NkZGTm0xNEE?oc=5",
+      "time": "오늘 05:00",
+      "is_today": true,
+      "media": "산케이스포츠",
+      "team": "야쿠르트 스왈로스",
+      "color": "#475569",
+      "category": "👔 감독·코치진"
+    },
     {
       "title": "[야쿠르트] 코가 유대, GG상 너무 잡아서 멸! 「모든 것을 이긴다」1800만엔 증가의 연봉 4800만엔",
       "summary": "야쿠르트 스왈로스 관련 — 경기 결과와 주요 선수 활약, 포스트시즌 판도를 다룬 기사입니다.",
@@ -249,42 +170,20 @@
       "team": "야쿠르트 스왈로스",
       "color": "#475569",
       "category": "📰 구단 소식"
-    },
-    {
-      "title": "“프로 미경험” 감독이 이끄는 하야테 시즈오카 주니어, 눈의 신궁에서 “역사적 1승”… NPB 주니어 토너먼트 개막",
-      "summary": "야쿠르트 스왈로스 관련 — 감독·코치진 인사와 선임·퇴임 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41MFJzdE1ZM1h3X1BleWhYZ0lwWC1aVGxFVVVUanVsUnRTcTk3TE9saTc5TWd6b25VUGgyMFBOYVpXTm1NNS1GVmoyVDB1cmF3SHZwX0FFVnA?oc=5",
-      "time": "어제 20:01",
-      "is_today": false,
-      "media": "풀카운트",
-      "team": "야쿠르트 스왈로스",
-      "color": "#475569",
-      "category": "👔 감독·코치진"
-    },
-    {
-      "title": "야쿠르트 오쿠가와 쿄노부 투수가 고마쓰 돔에서 야구 교실 「건강한 아이들의 모습에 나도 힘을 받았습니다」",
-      "summary": "야쿠르트 스왈로스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzUnM0ZXpPXzZrUFdlSnlwWWFWbnRPSjJkQ19FVGoyQnNNX0xKTEQtcFR3dkF5N3JTVFpWRXFtU3NyeXJLOXZET21IRjBnd2l0RzBWT0VVX0l3Zw?oc=5",
-      "time": "어제 19:13",
-      "is_today": false,
-      "media": "이시카와 TV",
-      "team": "야쿠르트 스왈로스",
-      "color": "#475569",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "야쿠르트 오쿠가와 쿄노부 투수가 고마쓰 돔에서 야구 교실 「건강한 아이들의 모습에 나도 힘을 받았습니다」(이시카와 TV)",
-      "summary": "야쿠르트 스왈로스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aYzM3TGlHY21faGI0d0VYbE9xdHhIN0R5TFlYRnR4b0l1cS1PMmsyc1V6UkVMVEJqTndtaGFKVE11aDVfMnM4eHJ0clJfdHN2ZzhpMlBHVXJQQnVkTFNHQ3NfeFBqcDh2OW1VWjlCOWctR1FiY2p4WkRjWWhyRGM?oc=5",
-      "time": "어제 19:08",
-      "is_today": false,
-      "media": "야후 뉴스",
-      "team": "야쿠르트 스왈로스",
-      "color": "#475569",
-      "category": "📰 구단 소식"
     }
   ],
   "히로시마 도요 카프": [
+    {
+      "title": "고소 상대에게 2HR… 상대 벤치에 「혐미」의 손짓 나중에 알게 된 명장의 분노 「무슨 일」",
+      "summary": "히로시마 도요 카프 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tWXdxOUJmVFRkd21IRVhJQjdFX2hmc0x2LTRMU0RKenNXYlpFWEdaUXpjdmxmczhoYUhNTzNIRk42TFNEOFRMV3BIUDJHZ3o4TzgzRDdBOEc?oc=5",
+      "time": "오늘 05:10",
+      "is_today": true,
+      "media": "풀카운트",
+      "team": "히로시마 도요 카프",
+      "color": "#EF4444",
+      "category": "📰 구단 소식"
+    },
     {
       "title": "12.26 오늘의 카프 | Carpred",
       "summary": "히로시마 도요 카프 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
@@ -308,7 +207,7 @@
       "category": "👔 감독·코치진"
     },
     {
-      "title": "U-12 대표에 숨쉬는 「쿠와타 마스미의 가르침」 프로의 등룡문 “첫날에 3발”",
+      "title": "U-12 일재에 숨쉬는 “쿠와타 마스미의 가르침” 프로의 등룡문 “첫날에 3발” “하늘 흔들림은 아무것도 생기지 않는다”",
       "summary": "히로시마 도요 카프 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Bam5GRlBKOWhCS0lZS0hieVVTaVFYSWd1SmZLVlg1dHZrbm1HQXZaREt2dnVxVHFTLXI5QUhRT3RVQk9WNUMzQlVteUNSVjEtaGwwYWxMX3htUFRaYmMwdWtpUHpBUFFxUHE4ak1MY0g?oc=5",
       "time": "어제 21:58",
@@ -328,134 +227,22 @@
       "team": "히로시마 도요 카프",
       "color": "#EF4444",
       "category": "📋 전력외·은퇴·이적"
-    },
-    {
-      "title": "지금 최선을 다하는 당신에게 전달! #신원 사야카 #유케 #오리지널 곡 #응원송 #카프 #매일투고중",
-      "summary": "히로시마 도요 카프 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1nRW1DaS1GVEt4QnJpa1RyVDhJRFVXaDBob2FzN0pyLVRBZnBPb0JzTGZXZUdldy10aUIw?oc=5",
-      "time": "어제 20:27",
-      "is_today": false,
-      "media": "Howl.link",
-      "team": "히로시마 도요 카프",
-      "color": "#EF4444",
-      "category": "📰 구단 소식"
     }
   ],
-  "소프트뱅크 호크스": [
+  "소프트뱅크 호크스": [],
+  "오릭스 버팔로즈": [],
+  "지바 롯데 마린스": [
     {
-      "title": "거친 수면을 타고 난 마부쿠로 의칙이 득점률 톱에 부상",
-      "summary": "소프트뱅크 호크스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzaHFzbHlaLWdKN1IxWmF1d0lKWWJpWE9PeklwUWRWUmh1YlZfbmsxQ05BNjRycUlPOVNtUW5ReUlsQ1VXdXRVTQ?oc=5",
-      "time": "어제 19:05",
-      "is_today": false,
-      "media": "경정 마쿠르",
-      "team": "소프트뱅크 호크스",
-      "color": "#FBBF24",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "[속보]소프트뱅크 호크스, CS돌파 축하해! 기념 세일이 속속 개최",
-      "summary": "소프트뱅크 호크스 관련 — 경기 결과와 주요 선수 활약, 포스트시즌 판도를 다룬 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBZjI2NjQwa1FhTzhKSWJ2d05MdDRYTU5SLTNTUEowV3J2czRYNmZsNEFobFkxT1JTMmtrMTc5SHJTekR0Y1hqNVRNSENoa3NxUEtKZW8yRGh5MExSaW04WHdkSzVtd9IBa0FVX3lxTFBXMGlaMUkwRUl4cHI4Ym1zZndPU19yQWNNWUx1VWxKSHowdTYyRnJheVJXQS0wcF9nLUlOU0RvWE5JYkxXQmplaDJwcEFHZUl5Q21LakkwdV96Q2oyeUJ0dWd6c3BxNjUzVHNj?oc=5",
-      "time": "어제 18:35",
-      "is_today": false,
-      "media": "워커플라스",
-      "team": "소프트뱅크 호크스",
-      "color": "#FBBF24",
-      "category": "🏆 포스트시즌 & 경기"
-    },
-    {
-      "title": "호크스 카이노 선수가 초등학생과 교류 「꿈을 가지고 좋고 좋아하는 것을 계속해」 키타모야스 초등학교 [사가현] | 사가 뉴스",
-      "summary": "소프트뱅크 호크스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QUkY3NF83aXZEakoybV9UTTBiT3lXTjQ4eGM2d0h5eXN5dl9odXBsV2FvY1dVTzlwYk0zZHVGakpaOTJWMy1NU0pLRHowcXJiendJM18td3pmakZTQmJjaXVn?oc=5",
-      "time": "어제 18:14",
-      "is_today": false,
-      "media": "사가 TV",
-      "team": "소프트뱅크 호크스",
-      "color": "#FBBF24",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "프로야구 12구단·총세 24명의 현역 선수가 스튜디오 대집결! 일본 일련패의 소프트뱅크에 타구단이 “토크”로 리벤지 선언! ? 신체제·요미우리의 앙천 오퍼＆한신의 폭소 사우나 비화 등 금단의 뒷 이야기가 가득!",
-      "summary": "소프트뱅크 호크스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wdDlDSzlLUE1JbUthbUFmUjg5N2lzWjdsNGVVX2hMUnd5UDhFMmN3NFYzQk9MZDBkRmxLLXdNd1ZXVzk2RUxScl82RVU2SE1yU283OWJyOTdZbkRDcUhv?oc=5",
-      "time": "어제 18:00",
-      "is_today": false,
-      "media": "후지 TV",
-      "team": "소프트뱅크 호크스",
-      "color": "#FBBF24",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "『정크 SPORTS』프로야구 12구단·총세 24명의 현역 선수가 참전 일재 등장에 하마다 마사히로 「저런 누구도 이길 수 없다(웃음)」",
-      "summary": "소프트뱅크 호크스 관련 — 경기 결과와 주요 선수 활약, 포스트시즌 판도를 다룬 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52QzhYYTFxOHdyVGVLWlJzRjkwT3lud1lpUzRaaXNwdUNRMDVTY3JncmhDaU1zME9TcGhabjFfZG9uTW5kRUxaYmc0MWtBaHNGdXl3ZVIydWc2LTZfaWFqSkU3Q2lKdkE5M2gzc29IOV9uMDlfS0xpM2hXRkVUSVU?oc=5",
-      "time": "어제 17:30",
-      "is_today": false,
+      "title": "롯데·사블로 감독 대망의 신외국인 투수, 크리스·파닥 “우승에 공헌할 수 있도록, 전력을 다한다”(산케이 스포츠)",
+      "summary": "지바 롯데 마린스 관련 — 감독·코치진 인사와 선임·퇴임 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95UTRJWEF1MWxLLWYxN1BPS1h3d3c5S1J1TW42V19yYS1TTnlKUDZuV0tDSnFBQVNReFNiRlV5TENjZmplUUVpUm81WFZMNko3VHRSWW9TVkdUZXRzZGtkOHdnUWpkWmxkREl0aDU0eW85UVY2UmRJSDBOUnBHcnM?oc=5",
+      "time": "오늘 05:16",
+      "is_today": true,
       "media": "야후 뉴스",
-      "team": "소프트뱅크 호크스",
-      "color": "#FBBF24",
-      "category": "🏆 포스트시즌 & 경기"
-    }
-  ],
-  "오릭스 버팔로즈": [
-    {
-      "title": "프로야구 전력외 통고 [글자] ~야구를 포기할 수 없는 남자들~",
-      "summary": "오릭스 버팔로즈 관련 — 전력외 통고, 은퇴, FA·트레이드 등 선수단 이동 소식입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IVW4tUUhNdnJ6MHFMQ1Q3OGNFd05pdlJDZXNGbXFlemZVbDZEMlktZmNNSTFvNFJQbHB3R3pIVkc3M2RNSmgzWlRKTmNOeV80NDRkQnN3?oc=5",
-      "time": "어제 23:20",
-      "is_today": false,
-      "media": "TBS TV",
-      "team": "오릭스 버팔로즈",
-      "color": "#1E293B",
-      "category": "📋 전력외·은퇴·이적"
-    },
-    {
-      "title": "「눈물샘 붕괴했습니다」주니치・야나기 유야, 오리 이적의 나카지 레아에 에일 송별회에서 후배 3명에게 선물도",
-      "summary": "오릭스 버팔로즈 관련 — 전력외 통고, 은퇴, FA·트레이드 등 선수단 이동 소식입니다.",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wVzMxWldQYUh3MVc1TDBGMllqNEdjRlRiLXIyaENGenk3aHFqc29QaWx3SmFkczZfWVBWeFVmWDI3WVh4YjAybTJLYXJBN1l2c2pzQ1E2aHFCQWxkUlhXOGJYUHRmVEVHbXNxWmx3?oc=5",
-      "time": "어제 20:42",
-      "is_today": false,
-      "media": "au 웹 포털",
-      "team": "오릭스 버팔로즈",
-      "color": "#1E293B",
-      "category": "📋 전력외·은퇴·이적"
-    },
-    {
-      "title": "NPB 주니어 토너먼트 개막… 요미우리는 4-3에서 오릭스에 역전승",
-      "summary": "오릭스 버팔로즈 관련 — 경기 결과와 주요 선수 활약, 포스트시즌 판도를 다룬 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtU0xYaTV5eXdvOVBTNDVhLTUwbXBHNkxMNDlENVlOa2lZV2V0UE0yRm9JaWVWa1FMdDZVMUd4UlBaOW5iNG0yZDJzZl93NzlCaHl5SGlnUlk3MlpWemFSZTZEeHhHUkhlaDdPX3Rxc1dNRUJmQUdhSjBQRQ?oc=5",
-      "time": "어제 19:30",
-      "is_today": false,
-      "media": "요미우리신문",
-      "team": "오릭스 버팔로즈",
-      "color": "#1E293B",
-      "category": "🏆 포스트시즌 & 경기"
-    },
-    {
-      "title": "[오릭스] 전 감독의 나카시마 사토시 SD의 직책 변경 발표 편성 전반을 관할하는 CBO에",
-      "summary": "오릭스 버팔로즈 관련 — 감독·코치진 인사와 선임·퇴임 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXVxNTFkSzNmNkhmRTBoSkowd0RjVXlFUGpOSmQ1RTVmUEhndllGVVhNeUZhaWJWM01VTGsxR2Z2Q0poVmhyVHp6LXRxRGJWbHVzTHJYa0dlZWZRd3hlR1lTOF95ejVUd3ZLLTZKZWtFMTYzMXp5OTV5Nl82TE4xSFpyRVZBaTdHcG5SMTd0aGVNWHBDUHRIeTM3bVJCUl9wM1E5TjZqTDNPMlBOZlFTU1dnRlA?oc=5",
-      "time": "어제 19:05",
-      "is_today": false,
-      "media": "닛칸스포츠",
-      "team": "오릭스 버팔로즈",
-      "color": "#1E293B",
+      "team": "지바 롯데 마린스",
+      "color": "#94A3B8",
       "category": "👔 감독·코치진"
     },
-    {
-      "title": "「와아 호화」야마모토 유노부, 스기모토 유타로 등 “메리쿠리 송년회” “좋은 멤버 너무”",
-      "summary": "오릭스 버팔로즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jOTBxREpQelFDdkhVSEdDQk81dDJyaHAzanEySkhOdTF6Q1lLTHVnTnZiU0dUTmhJTFh1NzluRndPTjlWdDhzN0dtUk1uWDZraThreUpGTUZuRGhxRkxN?oc=5",
-      "time": "어제 18:29",
-      "is_today": false,
-      "media": "지바 TV 방송 주식회사",
-      "team": "오릭스 버팔로즈",
-      "color": "#1E293B",
-      "category": "📰 구단 소식"
-    }
-  ],
-  "지바 롯데 마린스": [
     {
       "title": "[지바혼] 「치바에 돌아오는 운명이나」",
       "summary": "지바 롯데 마린스 관련 — 감독·코치진 인사와 선임·퇴임 소식을 전하는 기사입니다.",
@@ -499,20 +286,53 @@
       "team": "지바 롯데 마린스",
       "color": "#94A3B8",
       "category": "📋 전력외·은퇴·이적"
-    },
-    {
-      "title": "2026년 4월 28일 지바 롯데 마린스 vs. 라쿠텐 골든 이글스",
-      "summary": "지바 롯데 마린스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZHBucDg1bGJNNGpxS0dIVng1RG1fRUJwcXZGcEVyeUp6Tk9vWFRZNVJuSUxQRHVCeHY3aDhDTjdDdHh0aTJtbjFuUC1ONmhFSjBrd0Y2b1l1aFN0RzRFQlRYWmZBZlh0S2E5aGJhRWtPcWdZMTI2Rk0yTnVaanZJUFdQbjFjX3NqOUhGWnlJZzF6Zw?oc=5",
-      "time": "어제 17:08",
-      "is_today": false,
-      "media": "스포츠호치",
-      "team": "지바 롯데 마린스",
-      "color": "#94A3B8",
-      "category": "📰 구단 소식"
     }
   ],
   "라쿠텐 골든이글스": [
+    {
+      "title": "라쿠텐 주니어 얕은 수륙인이 3 안타 4 타점 \"아빠, 엄마 덕분\"주말은 아오모리에서 센다이로 차로",
+      "summary": "라쿠텐 골든이글스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRjBRX3FGR2dsRzVkM3g4SXIwd0RWSFl4cU5fZ3dGTUhQTDR0MVRwOEdQZGI2dzcxQUVKaE9mdUpzZVZLUklPblFfTTBUd1o3dVBCaG15QUNtOEExMEo3NXhQU2JONXFUMERfVVJORlAxS3VOR2h4QlNiU0lLZkZCNzFCSWVJNnAwNDJrRXpncGZtSlBYTlVLN3BrRWJsMWRrem9YY09rNmVrODc1YmRaUg?oc=5",
+      "time": "오늘 05:27",
+      "is_today": true,
+      "media": "닛칸스포츠",
+      "team": "라쿠텐 골든이글스",
+      "color": "#991B1B",
+      "category": "📰 구단 소식"
+    },
+    {
+      "title": "[라쿠텐] 골든 엔젤스의 MEI와 NANAMI가 내시기에의 생각 「치아로서 일류의 역할을」(일간 스포츠)",
+      "summary": "라쿠텐 골든이글스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LMGt5OEhwNkR4V2RGYlVsVWVfVm5xY0o1SUd3ejN3bFRjQjRySHJyRDdxdGlqZnVUaWM3Y3dKVTJOVXpJUlFYR3ZabVRFUGtyb0JJZnlkeU9IU25nM0p6cmtwaENITkhndURqX1dyLUJHUW1NS2lwZU5YcW5DLWs?oc=5",
+      "time": "오늘 04:58",
+      "is_today": true,
+      "media": "야후 뉴스",
+      "team": "라쿠텐 골든이글스",
+      "color": "#991B1B",
+      "category": "📰 구단 소식"
+    },
+    {
+      "title": "[라쿠텐] 골든 엔젤스의 MEI와 NANAMI가 내시기에의 생각 「치아로서 일류의 역할을」",
+      "summary": "라쿠텐 골든이글스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUmI3MjBwVVVqVWRUZl80dUkzYVFLbWRmdTQ4Wm80VDNEVlJpVFIwbTRFY3o4TFpoQUVON01kOWcya3o0aVFtUzR4dTFLMHJubjVJb0d4NW5qaGloWG5PdVlLSV9DRW8xWVJJUGI5Tm5ZaVVJbG9QRWFlSVFkUUtXUUgyNXY5VnRxelFsTGdLaw?oc=5",
+      "time": "오늘 04:55",
+      "is_today": true,
+      "media": "닛칸스포츠",
+      "team": "라쿠텐 골든이글스",
+      "color": "#991B1B",
+      "category": "📰 구단 소식"
+    },
+    {
+      "title": "[요시이 리인 편] [감바레 일본 프로 ​​야구!? 리턴스 26/27]",
+      "summary": "라쿠텐 골든이글스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KLVh5ZEJzQ3g1UkNTRnlBcjJsck9WNmFYYVJKYkNPOThleHlHSjNraHE0dHdfYTdDTk1FQWplR2h4d29uR2wyM2piT19yS1gwVW1ET3ZYRVVETl92UERJOHhGNExGLXg1dkFrRldsRzlqQQ?oc=5",
+      "time": "오늘 01:38",
+      "is_today": true,
+      "media": "ABEMA",
+      "team": "라쿠텐 골든이글스",
+      "color": "#991B1B",
+      "category": "📰 구단 소식"
+    },
     {
       "title": "경기 일정 / 대전 조합 | NPB12 구단 주니어 토너먼트 KONAMI CUP 2026",
       "summary": "라쿠텐 골든이글스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
@@ -523,53 +343,20 @@
       "team": "라쿠텐 골든이글스",
       "color": "#991B1B",
       "category": "📰 구단 소식"
-    },
-    {
-      "title": "방송 및 방송 예정 (라이브) | NPB 주니어 토너먼트 KONAMI CUP 2026",
-      "summary": "라쿠텐 골든이글스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ENEVsUmNCNFljOTZrc3lHclRTZUVqXzdxVWd2WmNHZ0tZMzh4REVOeUJ1UzVPMWlyWWRtajJNQ0RLbzh3UXZHT3MtX2VfMTRxUHNqTWNjeEN4Zw?oc=5",
-      "time": "어제 21:36",
-      "is_today": false,
-      "media": "npb.jp",
-      "team": "라쿠텐 골든이글스",
-      "color": "#991B1B",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "방송 및 방송 예정 (녹화) | NPB 주니어 토너먼트 KONAMI CUP 2026",
-      "summary": "라쿠텐 골든이글스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZbzhPZndqYXlmNDVZVFdldXdKNzRMOUlyZ3A5UkVPaWo3MFg5QUJHNDVBNXZTdzlKV1hVWnAzZk1USjdQQWhpdEYtZWM4UFFJZjdvRW1PVHFYd0RzUXlJ?oc=5",
-      "time": "어제 20:50",
-      "is_today": false,
-      "media": "NPB 공식",
-      "team": "라쿠텐 골든이글스",
-      "color": "#991B1B",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "2026년 4월 28일 지바 롯데 마린스 vs. 라쿠텐 골든 이글스",
-      "summary": "라쿠텐 골든이글스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZHBucDg1bGJNNGpxS0dIVng1RG1fRUJwcXZGcEVyeUp6Tk9vWFRZNVJuSUxQRHVCeHY3aDhDTjdDdHh0aTJtbjFuUC1ONmhFSjBrd0Y2b1l1aFN0RzRFQlRYWmZBZlh0S2E5aGJhRWtPcWdZMTI2Rk0yTnVaanZJUFdQbjFjX3NqOUhGWnlJZzF6Zw?oc=5",
-      "time": "어제 17:08",
-      "is_today": false,
-      "media": "스포츠호치",
-      "team": "라쿠텐 골든이글스",
-      "color": "#991B1B",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "<화상 2/3> 프로야구·라쿠텐의 새로운 캐릭터는 아저씨!?",
-      "summary": "라쿠텐 골든이글스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkR1o2aGF5QmI2VzBMVGkwZXIzUUVCSklOUmhWUlNGb2cyRkNSU1RYZ25WZERWbUMxTWR3OFZ0SlZJcG9HeWVmYkU3aW82T2VrejdmWDUxbmFIS3NkLWpNMFNkc296T2UtN1E?oc=5",
-      "time": "어제 16:18",
-      "is_today": false,
-      "media": "워커플라스",
-      "team": "라쿠텐 골든이글스",
-      "color": "#991B1B",
-      "category": "📰 구단 소식"
     }
   ],
   "세이부 라이온즈": [
+    {
+      "title": "SSK 「2027년 SSK BASEBALL의 카탈로그 표지는…",
+      "summary": "세이부 라이온즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oaExzNUtfTk1NM0JEUkhNVV9HQVlYNk1OeEdqc1hSX2NqOEhBRGZyY3BJLUlaS3hDRTB0amNsWm9hekFyUzVpZUxBaWx2TXBXTmxBMXZGYzBSZw?oc=5",
+      "time": "오늘 02:00",
+      "is_today": true,
+      "media": "도라 요소 @ 모토케",
+      "team": "세이부 라이온즈",
+      "color": "#2563EB",
+      "category": "📰 구단 소식"
+    },
     {
       "title": "방송 및 방송 예정 (녹화) | NPB 주니어 토너먼트 KONAMI CUP 2026",
       "summary": "세이부 라이온즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
@@ -613,20 +400,42 @@
       "team": "세이부 라이온즈",
       "color": "#2563EB",
       "category": "⚾ 선수단 훈련"
-    },
-    {
-      "title": "프로야구 세이부 라이온즈의 이와키 료칸 투수가 제생회 도야마 병원을 방문해 입원 환자 등에 건강을 전달한다",
-      "summary": "세이부 라이온즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zUXBTc2Q3X0U1cDdLY09sSHYtM1Zob2t0bEl0amVlZnB1aHdmN3NsZWlzdmxwUDZXNXlGV0NUSzl4VEhiVWZ3eFF2UEJWQQ?oc=5",
-      "time": "어제 17:50",
-      "is_today": false,
-      "media": "FNN 프라임 온라인",
-      "team": "세이부 라이온즈",
-      "color": "#2563EB",
-      "category": "📰 구단 소식"
     }
   ],
   "니혼햄 파이터즈": [
+    {
+      "title": "기다 유오 GM대행과 타니우치 료타 코치가 포부 프로야구·닛햄, 본사에서 말한다",
+      "summary": "니혼햄 파이터즈 관련 — 감독·코치진 인사와 선임·퇴임 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQajk1alN5N3hsQ0NEYXlSYUFjX0VITTNLYmd5VkVIbjNrRzV6b0dZWWtGTkc1aUNvUF9EOVNqcnY2VVUxZ3QyaGU4MUtPbjhIbDJWWGtSbzM3YndqUHlqa2dTRS1OSUd5dmxLb3lDN0YyVTRaWmlxWlpzZUx3R2kybw?oc=5",
+      "time": "오늘 05:14",
+      "is_today": true,
+      "media": "UQ 라이프",
+      "team": "니혼햄 파이터즈",
+      "color": "#06B6D4",
+      "category": "👔 감독·코치진"
+    },
+    {
+      "title": "기다 유오 GM 대행과 타니 우치 료타 코치가 포부 프로 야구 · 닛햄, 본사에서 말한다 | 사회 | 이시카와 뉴스",
+      "summary": "니혼햄 파이터즈 관련 — 감독·코치진 인사와 선임·퇴임 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LTDRBX0JCRmNfUGJwU3pIVjJ4NHlXZDZUWENOWnVsQ283QmM0S2JuT0VmSnlKeC12eXdHS0twR0R4bG9raHI5TWZSWVJ3TFBTT1dHdlZLNA?oc=5",
+      "time": "오늘 05:00",
+      "is_today": true,
+      "media": "기타쿠니 신문",
+      "team": "니혼햄 파이터즈",
+      "color": "#06B6D4",
+      "category": "👔 감독·코치진"
+    },
+    {
+      "title": "기다 유우오 GM대행과 타니우치 료타 코치가 포부 프로야구·닛햄, 본사에서 말한다",
+      "summary": "니혼햄 파이터즈 관련 — 감독·코치진 인사와 선임·퇴임 소식을 전하는 기사입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ad2p0UjRpWDVGNEVqWmNWSWNuNmVsRGgwYUFQQjBRYklzR0VPd2RyWVh4RV85M2J1X3RMc1psSklCTGFXWDVNS3NOcw?oc=5",
+      "time": "오늘 05:00",
+      "is_today": true,
+      "media": "47NEWS",
+      "team": "니혼햄 파이터즈",
+      "color": "#06B6D4",
+      "category": "👔 감독·코치진"
+    },
     {
       "title": "HTB에서 「FFFFF(에프파이브) 2026년말 스페셜」이 12월 30일 방송!",
       "summary": "니혼햄 파이터즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
@@ -648,39 +457,6 @@
       "team": "니혼햄 파이터즈",
       "color": "#06B6D4",
       "category": "🎙 인터뷰 & 코멘트"
-    },
-    {
-      "title": "「기자의 사람에게 당해졌다(웃음)」오릭스·요시다 휘성이 격백하는 “요미우리 지망 보도”의 진상과 “금농선풍 드래프트” “2위 이하라면 위험했다”-2026 하반기 읽힌 기사(콘도 유스케)",
-      "summary": "니혼햄 파이터즈 관련 — 드래프트 지명 후보와 스카우트 동향을 다룬 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WSFdaWVlibDlZaWN1RGRVeDM0TVF4Tk8wSXFvMTFmaTdkMzRuS0o2OEk4QS1hY2JvT04xQ3E5Nk9kS0NWanJHejJTYWpjS3RMcUNxRE5qaVpucU94VS1z?oc=5",
-      "time": "어제 17:15",
-      "is_today": false,
-      "media": "Number Web",
-      "team": "니혼햄 파이터즈",
-      "color": "#06B6D4",
-      "category": "🎯 드래프트 & 스카우트"
-    },
-    {
-      "title": "프로야구 12구단·현역 선수 24명이 대집결! 폭소 토크로 일본 제일을 노리는 『정크 SPORTS 프로야구 스타 집결! 최강 SB에 리벤지! 토크 일본 제일 결정 SP」",
-      "summary": "니혼햄 파이터즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xdjR6WGhwcmdYNW9fY3Rtd05YdjhHV3c5Y1NCdEU5WUFxbzBkbHdnbG10NVU2emp4cUlvRFBITlk2OG1jbFZHQnZ4ZWxwazk3MVFJ?oc=5",
-      "time": "어제 17:00",
-      "is_today": false,
-      "media": "메자마시 media",
-      "team": "니혼햄 파이터즈",
-      "color": "#06B6D4",
-      "category": "📰 구단 소식"
-    },
-    {
-      "title": "니혼ハムジュニア・이나바 하루카 아츠시「(타격 폼이 아버지와)〝닮은〟라고 가끔 말해집니다」/NPB주니어",
-      "summary": "니혼햄 파이터즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaktLblotR1R3SWREWkMwWlQ4OGJ0Sm1GbVU0d3NqbzEzUkUtbDdNa2dQOXl0d3V5RGUtcWxQMjV5YzdPZjh5WGRzV01Oam1PRmtuWXBlQ1c1ZlBWdEtyWmhEZ3JvZjVoOG5ZWTl6dHA2bjM2WWNIMS05ZEQ2N2M5djBsOTA0ZEZtSGpvZGxLdHg5djhVb3lRcA?oc=5",
-      "time": "어제 16:48",
-      "is_today": false,
-      "media": "산케이스포츠",
-      "team": "니혼햄 파이터즈",
-      "color": "#06B6D4",
-      "category": "📰 구단 소식"
     }
   ]
 }
