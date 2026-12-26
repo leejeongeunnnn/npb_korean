@@ -3,26 +3,6 @@
   "days_fwd": 6,
   "days": [
     {
-      "date": "2026-12-03",
-      "display": "12월 3일 (목)",
-      "is_today": false,
-      "games": [
-        {
-          "gid": "2021052171",
-          "home": "NPB選抜",
-          "away": "台湾山林",
-          "score_home": "6",
-          "score_away": "3",
-          "status": "경기 종료",
-          "state": "final",
-          "start": "",
-          "venue": "아시아태평양국제야구장",
-          "venue_jp": "アジア太平洋国際野球場",
-          "series": ""
-        }
-      ]
-    },
-    {
       "date": "2026-12-04",
       "display": "12월 4일 (금)",
       "is_today": false,
@@ -211,13 +191,13 @@
     {
       "date": "2026-12-26",
       "display": "12월 26일 (토)",
-      "is_today": true,
+      "is_today": false,
       "games": []
     },
     {
       "date": "2026-12-27",
       "display": "12월 27일 (일)",
-      "is_today": false,
+      "is_today": true,
       "games": []
     },
     {
@@ -247,6 +227,12 @@
     {
       "date": "2027-01-01",
       "display": "1월 1일 (금)",
+      "is_today": false,
+      "games": []
+    },
+    {
+      "date": "2027-01-02",
+      "display": "1월 2일 (토)",
       "is_today": false,
       "games": []
     }
