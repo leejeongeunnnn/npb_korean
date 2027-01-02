@@ -1,30 +1,107 @@
 [
   {
-    "title": "아버지는 NPB 전설 돕는 사람…",
-    "summary": "세이부 라이온즈 관련 — 전력외 통고, 은퇴, FA·트레이드 등 선수단 이동 소식입니다.",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvLWdJT3ZOb0R4YU9vQUFkbl9Sdk9LSjJqcmFlanIwR1lmV0oyZzlCTWp2OGtGYkIxUDdjR2RlcGo4UWFxV0JZOU1MUk0xXzVNWEhuc24wOHlrblI2YU9VN2V3a0NCZGdPVFJXSy1DM3kyWndFbVYta1hGZXVOT28?oc=5",
-    "time": "오늘 14:53",
+    "title": "[니혼 ハム達孝太] 전날은 양 코데 화이트에서 거의 전신 디젤/연월 인터뷰 후편",
+    "summary": "니혼햄 파이터즈 관련 — 선수·지도자의 인터뷰와 발언을 정리한 기사입니다.",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKWEFSVkRGTzdGM09LQ2wtM0VEcE1idUlGZHdlLXRnaVYxaS15LXIyX2hCbTlvb3ZXLTFsUmZfQ2dFUzROUk9oNlpqZFdCSC14S3NreU5WWlJHbFRuQ1dFeUJ5dkZhTGxwYmNSS25IRjlrUENRQnVGSU9zWQ?oc=5",
+    "time": "오늘 19:49",
+    "is_today": true,
+    "media": "닛칸스포츠",
+    "team": "니혼햄 파이터즈",
+    "color": "#06B6D4",
+    "category": "🎙 인터뷰 & 코멘트"
+  },
+  {
+    "title": "야마모토 마사루, 최근 프로 야구에서 줄었다고 느끼는 투수의 타입이란 「요시미군이나 쿠와타씨같은… 」",
+    "summary": "일본 프로야구 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MbzRXQmVKdHpyekNQb2RqVW1yTGREclQ3OFM4aE1XbDVBT0IyX2lnMDdIU3ZRYk40MVlrcm5aWE5MYi1nMUJIZWVmMjhPSnY4N21YTXZsOGFEWS10?oc=5",
+    "time": "오늘 19:35",
+    "is_today": true,
+    "media": "마이 네비 뉴스",
+    "team": "NPB 종합",
+    "color": "#3b82f6",
+    "category": "📰 구단 소식"
+  },
+  {
+    "title": "니혼 햄·신조 감독, 작계 도중의 퇴임 위기를 고백 “책임 취하는 방향으로 가지 않으면 안 되는 시기도”(사진·이미지 1/2)",
+    "summary": "니혼햄 파이터즈 관련 — 감독·코치진 인사와 선임·퇴임 소식을 전하는 기사입니다.",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeFJncGNYNHFEWE1yZDdZOExoQVhFcE5xdU5zOUJHcmJDM0ZVS0ZhQkNEaG5DNlV5N1p2R2NZU0k2czVXSExwcjVBRUpQblZTRWxnekNrb0hEVU5wenlXenhuMlc4OVhQNkdnWlhZTnNsdllDWnBHYXVKMzJBalRMRFF5UW9zbVVMWFl4NVVhUjRhNnJqTnVON3lfUVE5MGVG?oc=5",
+    "time": "오늘 17:40",
+    "is_today": true,
+    "media": "산케이스포츠",
+    "team": "니혼햄 파이터즈",
+    "color": "#06B6D4",
+    "category": "👔 감독·코치진"
+  },
+  {
+    "title": "사사키 주히로, 구속이 요구되는 최근의 프로야구에서 느끼는 변화 「우리들의 때는…",
+    "summary": "일본 프로야구 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4eGJRc1ZpMlhYbGlvcEVRVFFSVzY4cWtmU2RnZUllZGZaY1dMMHZXcTNqRHZxRjhqcjZ3VW9pY3I0Ty1SM3FkQzY5bDZaUHBiMHRXcVFQRXBnYTRQ?oc=5",
+    "time": "오늘 17:35",
+    "is_today": true,
+    "media": "마이 네비 뉴스",
+    "team": "NPB 종합",
+    "color": "#3b82f6",
+    "category": "📰 구단 소식"
+  },
+  {
+    "title": "도호쿠 라쿠텐의 텔레즈나 한신의 위즈덤과 같은 NPB 이적도!? 지난 6년에 MLB에서 80홈런 이상의 FA",
+    "summary": "한신 타이거스 관련 — 전력외 통고, 은퇴, FA·트레이드 등 선수단 이동 소식입니다.",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaTJKN0NQLWVISXZodng5T1puMk9XWmpxYnRfOWpUNVZLYTRXS3hlbTM5aVJaaWIzNTJDWU9wTXVnc0pneVlBejZ4dWZ0ZjY2RU91eFR5SVVFekxvUVJUMzV4a1diaXIxekZHOFpycUVEMXR4QzVVUDIybXFaTXNBcDV6QTZJdzZS?oc=5",
+    "time": "오늘 17:15",
     "is_today": true,
     "media": "야후 뉴스",
-    "team": "세이부 라이온즈",
-    "color": "#2563EB",
+    "team": "한신 타이거스",
+    "color": "#EAB308",
     "category": "📋 전력외·은퇴·이적"
+  },
+  {
+    "title": "[DeNA] 신인 선수의 1년째를 되돌아 본다~요코하마 DeNA 베이스타스편~",
+    "summary": "요코하마 DeNA 베이스타스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeHFxTVBfR3J0aW1hQnhhNERlMG5lUy1tbnZvcGs1NGdVeUxnNDk4ZkJYZzFUT2tfTmhyTWNMMXV0R2lCaFFVMHJMZE1EcFhFOW10ZUFrYXYwS2VZMWVLdzdZaE9DMzF1RmdBQTN3UnAybXdrVktqYjFyTjJjcHRjRXpB?oc=5",
+    "time": "오늘 17:09",
+    "is_today": true,
+    "media": "Sporting News JP",
+    "team": "요코하마 DeNA 베이스타스",
+    "color": "#2563EB",
+    "category": "📰 구단 소식"
+  },
+  {
+    "title": "『실황 해설 야구 여행~프로 야구 88년 세대 여행! 제4탄~』｜스포츠,엔터테인먼트",
+    "summary": "일본 프로야구 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81amNvZ2IwS2hiT1ZtT1NsanJDaEJxV01LV0RLcUdyb2J0QnpwRGlZY2NsNlkxR09jTXBBcGg0UEpyRUVwdE92b2tzdjB2WWhCVDYwc3RKOXNVLVRzTVVrVmdOZmZRSGJCMzFN?oc=5",
+    "time": "오늘 16:42",
+    "is_today": true,
+    "media": "BS 후지",
+    "team": "NPB 종합",
+    "color": "#3b82f6",
+    "category": "📰 구단 소식"
+  },
+  {
+    "title": "주니치·오노 유대 “순위를 밀어 올릴 수 있는 활약과 투구를 하고 싶다” 항례의 대문자산 등산으로 시동(사진·이미지 1/1)",
+    "summary": "주니치 드래곤즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZURpTlZPa2c0T2IzLVIwNUJ2bjVHN1lkMXFucFBEWk1HU0N2M3J5NDU2WTBXUkxkYUtkWmw1R0d5R3JVLVdmVjVSYWRxMEFLM3p4OEhVWFBZbmRFTy1qeHpTZ21vT3NPNDVNMHItYzlDYVgtaWFWdGpTLXNmSk5hUE14WG5wdWVFaEotWm5NQ0RoNHA1T2M0NmRvMlcwbWQ4U3BlOWdoMmg3R29FTXN2em1Vbkc0TjdpWGdPc2VvaUU5c1U?oc=5",
+    "time": "오늘 15:48",
+    "is_today": true,
+    "media": "산케이스포츠",
+    "team": "주니치 드래곤즈",
+    "color": "#3B82F6",
+    "category": "📰 구단 소식"
   },
   {
     "title": "아버지는 NPB 전설 돕는 사람…",
     "summary": "세이부 라이온즈 관련 — 전력외 통고, 은퇴, FA·트레이드 등 선수단 이동 소식입니다.",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9KRXNNVW9TanpUNEt5b1RGRWpjaDhtbzhjSWR5YmtwazhwRDJidzBjNnRkV2U1b2d2TTlXU1J3eml6clFzZGFJ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yVFVOY01XaHRuamlIRkVsX0dmVVdhczI5UlRDVmNfTUJZRnZSUDZvZ3R2dWtLYi1PakVZQnBVX3JvRVRpNHE2cUNaSzJBQjJWYlVWcGZPY2w?oc=5",
     "time": "오늘 14:53",
     "is_today": true,
-    "media": "스포츠 불",
+    "media": "풀카운트",
     "team": "세이부 라이온즈",
     "color": "#2563EB",
     "category": "📋 전력외·은퇴·이적"
   },
   {
-    "title": "「프로야구 88년 세대 여행! 제4탄」에서 요미우리·사카모토 용사가 타격 개조의 힌트 준 “어떤 선수” 밝힌 3일, BS후지로 방송(사진·이미지 1/1)",
+    "title": "「프로야구 88년 세대 여행! 제4탄」에서 요미우리·사카모토 용인이 타격 개조의 힌트 준 “어떤 선수” 밝힌 3일, BS후지로 방송",
     "summary": "요미우리 자이언츠 관련 — 선수·지도자의 인터뷰와 발언을 정리한 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVU8yckpCN3J6VGFEQl9WM0t3NFc2OHhxSGVPV2NQWUlEVFpfWjZONnRpOEpkUFEtYmF1LVc5Y214cXBqMVJRNngwNS0tWGZlOGNLemkwSlNEb2dreXY2MkNPTWUzUlRDY1NnUXhhWmtReUFzelRYeVQ0NDF1Z29XRGhmanlQZmFTeUlSMVNLalJja1I5ZC15aTRPZGNRN3NoR3c?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeDBZVHdscjViNm9QYVNUdGVRa1pXUmU4M0ZGbFBXckU0UEs2ZzF1aE02aVcwZWRkVHFvVVhVQjJhUFp3ZWxPNEpSRVh3djNCcjFEMnQxS3FHdU1xTlZRZWR0bUFoMkVoZ1ZyUURTaW5JYmx2TUhodk5aN212RHlNcjFwYzBsaDR2cWVDRDFBUU1jTXF2Vmc?oc=5",
     "time": "오늘 14:48",
     "is_today": true,
     "media": "산케이스포츠",
@@ -33,9 +110,20 @@
     "category": "🎙 인터뷰 & 코멘트"
   },
   {
-    "title": "「프로야구 88년 세대 여행! 제4탄」에서 요미우리·사카모토 용사가 타격 개조의 힌트 준 “어떤 선수” 밝힌 3일, BS후지에서 방송",
+    "title": "「프로야구 88년 세대 여행! 제4탄」에서 요미우리·사카모토 용사가 타격 개조의 힌트 준 “어떤 선수” 밝힌 3일, BS후지에서 방송(사진·이미지 1/1)",
     "summary": "요미우리 자이언츠 관련 — 선수·지도자의 인터뷰와 발언을 정리한 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0toeTZLRHNMRVBnbjlDVmJGQ3JmQnZXcDNiUnY4WlNJeTJfcEZ0WGQ1SWNtWVA5dl9yS3lSTmZySGhSYTlHS1BVem9hOEFKRDNXdndHNmZGOHpDMHo0R2NfNVRDWFZhZFFZOXIzYmFTVDNIUXllbXdmeldJSlk0LWxFZlpTN21oM0FQaUlNdC14NTV4aDY3Ynh5U3JleE5jYUJOR1J1VGJBc3ZN0gGyAUFVX3lxTE4tSmFNWGxWalNETF9iejdYWkt5ZXJyUnNpRUFEVExmUVc3Q2NXcEJhRU9JUmpDV1lyN1hjVmhFZ1ZWYndQZ0Z6emp4bGR2R2gzOE16cFpvY3R4c3FicVI2STIxUDdQYnM4T0RHalBzWU5uVGU0cWdNenNadm1XTWxNSFJrZTQyNTdSTm5BU2pjbnFnOTJXZ3hiM0RISFdWbjNpVHZMdjg2azRDSzh5dzNGQ2c?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPREV6ZHZTSVNFSzVSbldwbUtWY0RRenZ1MTk5S3RhalhmMFB3Vzk2R3JuczV0X1F3UlZWV18zZW92LWw2c3l4QVI5SElHRmxBNXlIdkhOcmxEZjBTM0QtUzZ5TjBHVzVfNFNnenpEcUJjOFFCcWhLRENPNDNjbGpKN1VXTjBfa2l5aDdnX3RuUlNhN1ZrWGN0SkVNdkxLT1ZnTXZUNWJKa2JReVh1ZFhNUTh3anYtTmRUdTJXa2lfN3VqUQ?oc=5",
+    "time": "오늘 14:48",
+    "is_today": true,
+    "media": "산케이스포츠",
+    "team": "요미우리 자이언츠",
+    "color": "#F97316",
+    "category": "🎙 인터뷰 & 코멘트"
+  },
+  {
+    "title": "「프로야구 88년 세대 여행! 제4탄」에서 요미우리·사카모토 용인이 타격 개조의 힌트 준 “어떤 선수” 밝힌 3일, BS후지에서 방송",
+    "summary": "요미우리 자이언츠 관련 — 선수·지도자의 인터뷰와 발언을 정리한 기사입니다.",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUphTVhsVmpTRExfYno3WFpLeWVyclJzaUVBRFRMZlFXN0NjV3BCYUVPSVJqQ1dZcjdYY1ZoRWdWVmJ3UGdGenpqeGxkdkdoMzhNenBab2N0eHNxYnFSNkkyMVA3UGJzOE9ER2pQc1lOblRlNHFnTXpzWnZtV01sTUhSa2U0MjU3Uk5uQVNqY25xZzkyV2d4YjNESEhXVm4zaVR2THY4Nms0Q0s4eXczRkNn0gGyAUFVX3lxTE4tSmFNWGxWalNETF9iejdYWkt5ZXJyUnNpRUFEVExmUVc3Q2NXcEJhRU9JUmpDV1lyN1hjVmhFZ1ZWYndQZ0Z6emp4bGR2R2gzOE16cFpvY3R4c3FicVI2STIxUDdQYnM4T0RHalBzWU5uVGU0cWdNenNadm1XTWxNSFJrZTQyNTdSTm5BU2pjbnFnOTJXZ3hiM0RISFdWbjNpVHZMdjg2azRDSzh5dzNGQ2c?oc=5",
     "time": "오늘 14:48",
     "is_today": true,
     "media": "d 메뉴 뉴스",
@@ -88,23 +176,23 @@
     "category": "📰 구단 소식"
   },
   {
+    "title": "[프로야구] 카와바타 신고의 일본 제일을 결정한 일타는 DH제의 시합이었다…",
+    "summary": "일본 프로야구 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45YkM4dWtCWllqckhXWU1EeEVFNWxIbHBfY2FYbkxKaHRoc3lETlgwOGwyV2VLdDFhWXA3cWdCQ0dXaFJLV2dzVmVVeFE4LXg1Y1E?oc=5",
+    "time": "오늘 14:01",
+    "is_today": true,
+    "media": "마루스포",
+    "team": "NPB 종합",
+    "color": "#3b82f6",
+    "category": "📰 구단 소식"
+  },
+  {
     "title": "지구 V 싸움이나 관객수 1위를 목표로 「실현에 전력」니가타 프로야구단 사장, 이케다 타쿠시씨(45)령화 9년 도약(니가타)",
     "summary": "일본 프로야구 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdUE2SWUxbXQwbjFGNDR2YXNTVVhpbTZHMXJiWWstX2swZ0o4QmYxTXkybk9mLXNJZjAxWVpXRVpHWlE4bnlmV2NRNk5QanVPU18ydXQwRlFZWWxGN2hVaWN2QVBVeGRtQUhEVzRheFVualFXSExONm9PRzZzU3VSb3N1ZG8xQXJHVmtVbXBNN2dUNFZmUDBGTmw5cjZmUXJ3UjQ40gGjAUFVX3lxTE11QTZJZTFtdDBuMUY0NHZhc1NVWGltNkcxcmJZay1fazBnSjhCZjFNeTJuT2Ytc0lmMDFZWldFWkdaUThueWZXY1E2TlBqdU9TXzJ1dDBGUVlZbEY3aFVpY3ZBUFV4ZG1BSERXNGF4VW5qUVdITE42b09HNnNTdVJvc3VkbzFBckdWa1VtcE03Z1Q0VmZQMEZObDlyNmZRcndSNDg?oc=5",
     "time": "오늘 14:00",
     "is_today": true,
     "media": "d 메뉴 뉴스",
-    "team": "NPB 종합",
-    "color": "#3b82f6",
-    "category": "📰 구단 소식"
-  },
-  {
-    "title": "[프로야구] 카와바타 신고의 일본 제일을 결정한 일타는 DH제의 시합이었다…",
-    "summary": "일본 프로야구 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45YkM4dWtCWllqckhXWU1EeEVFNWxIbHBfY2FYbkxKaHRoc3lETlgwOGwyV2VLdDFhWXA3cWdCQ0dXaFJLV2dzVmVVeFE4LXg1Y1E?oc=5",
-    "time": "오늘 13:55",
-    "is_today": true,
-    "media": "마루스포",
     "team": "NPB 종합",
     "color": "#3b82f6",
     "category": "📰 구단 소식"
@@ -121,15 +209,26 @@
     "category": "📰 구단 소식"
   },
   {
-    "title": "『실황 해설 야구 여행~프로 야구 88년 세대 여행! 제4탄~』｜스포츠,엔터테인먼트",
-    "summary": "일본 프로야구 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81amNvZ2IwS2hiT1ZtT1NsanJDaEJxV01LV0RLcUdyb2J0QnpwRGlZY2NsNlkxR09jTXBBcGg0UEpyRUVwdE92b2tzdjB2WWhCVDYwc3RKOXNVLVRzTVVrVmdOZmZRSGJCMzFN?oc=5",
-    "time": "오늘 13:40",
+    "title": "DeNA, 세이부가 선승 프로야구 CS 개막",
+    "summary": "세이부 라이온즈 관련 — 경기 결과와 주요 선수 활약, 포스트시즌 판도를 다룬 기사입니다.",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01YUlpSXRjb0xSYTFzNWN2Q2JZVHYxd1ZPaG5EdWdLQUFQMUNBWURCMWFHY2h3MThXWFJGa0NnZEdXSG9TWHF0dnZNdU1Cd2NhTVB4ZUpQeGlVdnlPY000Q1N5RQ?oc=5",
+    "time": "오늘 13:30",
     "is_today": true,
-    "media": "BSFUJI",
+    "media": "산요 신문",
+    "team": "세이부 라이온즈",
+    "color": "#2563EB",
+    "category": "🏆 포스트시즌 & 경기"
+  },
+  {
+    "title": "[사진·이미지] 시즌 중에 갑자기 행방불명 \"어머니의 지지가 없었다면 죽었을지도…\"",
+    "summary": "일본 프로야구 관련 — 전력외 통고, 은퇴, FA·트레이드 등 선수단 이동 소식입니다.",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wQVpxdEFkUlNPaUpGTU54NEpFN1Y2NTNEVE80TWk3bWJxY3VxdFJaWnoyV0dsTURIbzJCZmZCcVMxNFFXaTV5UFRoYWYzM1JXUWRwcDRKNnYtc0htWXdyc2RBRlo?oc=5",
+    "time": "오늘 12:58",
+    "is_today": true,
+    "media": "사가 신문",
     "team": "NPB 종합",
     "color": "#3b82f6",
-    "category": "📰 구단 소식"
+    "category": "📋 전력외·은퇴·이적"
   },
   {
     "title": "남편은 6세 아래 프로야구 선수… 연말 명물 프로그램에 강림하는 시다 에리나에게 SNS 갈채 “41세인!?” “점점 매력이 늘고 있다”",
@@ -145,10 +244,21 @@
   {
     "title": "프로야구계 굴지의 꽃미남 신부와의 결혼식 2샷을 공개",
     "summary": "일본 프로야구 관련 — 전력외 통고, 은퇴, FA·트레이드 등 선수단 이동 소식입니다.",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zbm5NUzVFVWpTMjlCZjRVek1kWTk2ZkR1QWlUcmlWOURFR1lyZ1lCLUpJVjFXcWFWeWFVRmdLbkZfaGRZUVJ6eHFKWjBRbmEwak5EcGh3Y01PRkk3M1NNUkNB?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxS1BKZ0t1YUlPWUFOQVBFZFZKdUY1SDRVeHl2ZDZXMjk3VW9fTWxsUm0zVFVfbjNYX3A4ODJXbVJDOFd5dERHdXMwQ2t1MXIxeTJWZ3hTOHgyYlF1R2MzTmtlaXpTcTVXVlpxc0x6cUpWSlRuaS0xcWFPMmZ6Zjg?oc=5",
     "time": "오늘 12:13",
     "is_today": true,
-    "media": "스포츠호치",
+    "media": "야후 뉴스",
+    "team": "NPB 종합",
+    "color": "#3b82f6",
+    "category": "📋 전력외·은퇴·이적"
+  },
+  {
+    "title": "프로야구계 굴지의 꽃미남 신부와의 결혼식 2샷을 공개",
+    "summary": "일본 프로야구 관련 — 전력외 통고, 은퇴, FA·트레이드 등 선수단 이동 소식입니다.",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMGpSZlF4amJGS3Z2aEVnZUJHZUJwSjNNbzVfMUt5V0VQNTY4cUFzN25XSUl1bEJNSW54VG9PZVVUQmJWcjJIZFNiRkxzcXlTa1BBdzczNXoxd0hOUjl2MzhNQzNGR2wxbkd3eGVkRnVNN2FyLUc4cGo5YmNCRHkxRy1xYkF5ckFnc05RWXJ3?oc=5",
+    "time": "오늘 12:13",
+    "is_today": true,
+    "media": "야후 뉴스",
     "team": "NPB 종합",
     "color": "#3b82f6",
     "category": "📋 전력외·은퇴·이적"
@@ -171,6 +281,17 @@
     "time": "오늘 12:00",
     "is_today": true,
     "media": "고교야구닷컴",
+    "team": "NPB 종합",
+    "color": "#3b82f6",
+    "category": "📰 구단 소식"
+  },
+  {
+    "title": "칼비와 「프로스피 A」가 콜라보 선수 카드 첨부 감자칩을 기간 한정 발매",
+    "summary": "일본 프로야구 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52Z0dTVVdYUmU5YjFUdTBqUjVJU3kyckpVTlp1aFlxQ0JvakxNT05Gb1ktNWx4c3VHTmRtWUZsZ3AyR0lLTHJzS3gzdktKTkVGNExBcE1GY0h0QkFIaUNtRExtOA?oc=5",
+    "time": "오늘 11:00",
+    "is_today": true,
+    "media": "산요 신문",
     "team": "NPB 종합",
     "color": "#3b82f6",
     "category": "📰 구단 소식"
@@ -207,126 +328,5 @@
     "team": "요미우리 자이언츠",
     "color": "#F97316",
     "category": "📋 전력외·은퇴·이적"
-  },
-  {
-    "title": "프로야구 세이부·타키자와 나츠오 선수 “비약의 1년” 되돌아보는 27년 “우선 리그 우승”",
-    "summary": "세이부 라이온즈 관련 — 경기 결과와 주요 선수 활약, 포스트시즌 판도를 다룬 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BaFZiY3FhMXRDY1NSSzAwendsd2lqbm13eC1zWkM1VkM0aUxxcGFDVzhoRGNyLUJGcmNwSVplakFpMl9BMktpN0NBZ0Y3b0lkbXFiLWQxZXViaFlkazFXcS05VDdtMEdNbDQ1OVd3?oc=5",
-    "time": "오늘 10:35",
-    "is_today": true,
-    "media": "au 웹 포털",
-    "team": "세이부 라이온즈",
-    "color": "#2563EB",
-    "category": "🏆 포스트시즌 & 경기"
-  },
-  {
-    "title": "쓰리풋 라인 수비 방해란? 마지막 1구가 바꾼 프로야구사",
-    "summary": "일본 프로야구 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczlNV0lubmQ3VHRUX3JsMHNpV2p4Q1JpTjZHUER2VGxvNGJETnVucU9pVmpGVVhOdTBJcUU3X3RwTVFIcTBLNkcyeTY0YWhQNWRmd0NHcTJXNGJUc1BueFBKd2lXMEVVM3ZweEpDOEE0SnVmdks1ODUyRWViYWRtVm82aC1Xc2Vk?oc=5",
-    "time": "오늘 10:20",
-    "is_today": true,
-    "media": "abvmucet25.co.in",
-    "team": "NPB 종합",
-    "color": "#3b82f6",
-    "category": "📰 구단 소식"
-  },
-  {
-    "title": "〝 마린의 별",
-    "summary": "지바 롯데 마린스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CNUVCWFE5LUY3UC03amFtcDYybHdQREVCMmJqNzZCZElPbWZWay14TERXb2JVUzBFbmkySUZwZlMyY1d1LXVGRnhyQjhSMnFUcFpERUFXZXY2MGdKYUIteUhRVjNObDREbFR0UWhR?oc=5",
-    "time": "오늘 10:05",
-    "is_today": true,
-    "media": "au 웹 포털",
-    "team": "지바 롯데 마린스",
-    "color": "#94A3B8",
-    "category": "📰 구단 소식"
-  },
-  {
-    "title": "현역 시대는 '연습 싫어하는 남자'가 지도자에게 요미우리 우라타 슌스케 등 4명의 프로야구 선수를 배출",
-    "summary": "요미우리 자이언츠 관련 — 선수단 훈련 상황과 컨디션 조율 소식을 전하는 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0VmV6RWJia3lva2QzbGZLcXU1dkhtVmp2NHV2TzcyYVVoSlFHOGtHSGxQdzhMOTI3QlpRcGhxUFlnbFZwanRKLXYyR1lPNlpnU01ibjdEbHMxeUZZRU0wNHdQd2FXMkNIR2JpbC03b9IBdEFVX3lxTFAxZ1NGTm5qaXc0dDFsVHRIUk1hLVFtVHZQN0ptZjRSSjFHYmtHTTExUlB3SWJ1Z2wwVDZOalVhOHZtU3RCaWc0elBrMFV6M3hWaDBiMk9MRW9WLW90emVZUXJIdERSMU5zbkdnREZSTHIwY2dS?oc=5",
-    "time": "오늘 10:04",
-    "is_today": true,
-    "media": "Infoseek",
-    "team": "요미우리 자이언츠",
-    "color": "#F97316",
-    "category": "⚾ 선수단 훈련"
-  },
-  {
-    "title": "현역 시대는 '연습 싫어하는 남자'가 지도자에게 요미우리 우라타 슌스케 등 4명의 프로야구 선수를 배출",
-    "summary": "요미우리 자이언츠 관련 — 선수단 훈련 상황과 컨디션 조율 소식을 전하는 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CaHhEOTBtLU05NTFsdEJwT3ZTQVhIcUdFSFRHQnQ5ZXZWOGVOb2F1c213WTNHRzZGNlplWTcyNVh3d01qMFMxZW8tREU0bjN4TE8zMWxWN3duajVP?oc=5",
-    "time": "오늘 10:00",
-    "is_today": true,
-    "media": "도쿄스포츠",
-    "team": "요미우리 자이언츠",
-    "color": "#F97316",
-    "category": "⚾ 선수단 훈련"
-  },
-  {
-    "title": "[가르쳐! ○○ 선수] 니혼 하마 타미야 유료 팬 27 질문에 답변 후쿠야 상, 추격, 영어 5 점",
-    "summary": "니혼햄 파이터즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uRFRGdDBLbUhQWUc3MVdDZjEwMmxIZVMtNjFwSXhJR1A0UjV4akpCZWVyanlaNFFzZ3RYdEY4UmQ2N1AzMUx3d2drQklwc1hVbEdYUkJxQWtwdlJhdHJ5NmpuY1BITUJpbFNFZURyVTkwMmQtaDQzUWNqZw?oc=5",
-    "time": "오늘 09:00",
-    "is_today": true,
-    "media": "닛칸스포츠",
-    "team": "니혼햄 파이터즈",
-    "color": "#06B6D4",
-    "category": "📰 구단 소식"
-  },
-  {
-    "title": "신 부탁과 무연의 소프트뱅크 야마가와 호타카가 참배 등번호 변경의 연남이 노리는 5번째의 홈런 타왕",
-    "summary": "소프트뱅크 호크스 관련 — 경기 결과와 주요 선수 활약, 포스트시즌 판도를 다룬 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CeTNDamlOdk9pdUJ2bDlOMlZWZXZ3UVhyelNOU3VFNDdfbURUeGdGdDRoRW1mVUhQdlRGMFpRMGRhY3IxUzAwS0ZOWC1UVXk3UC15eWhfSjMzUjZickZFNWJCTkFIYUdtZWw5eXRHVXc2SUxoTV9ibktQcw?oc=5",
-    "time": "오늘 09:00",
-    "is_today": true,
-    "media": "닛칸스포츠",
-    "team": "소프트뱅크 호크스",
-    "color": "#FBBF24",
-    "category": "🏆 포스트시즌 & 경기"
-  },
-  {
-    "title": "[가르쳐! ○○선수] 니혼하마 타미야 유료 팬 27 질문에 답변 후쿠야상, 추격, 영어 5점 - 프로야구",
-    "summary": "니혼햄 파이터즈 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBiOHBWVlAzaERxRlFCQTVSOEFFVWp5WG5SUS05OExTeWx4T2s5QXJGeXRKVzZrR3hqOGUw?oc=5",
-    "time": "오늘 09:00",
-    "is_today": true,
-    "media": "Howl.link",
-    "team": "니혼햄 파이터즈",
-    "color": "#06B6D4",
-    "category": "📰 구단 소식"
-  },
-  {
-    "title": "니혼 ハム・신조 감독, 밝힌 『작은 무렵 되고 싶었던 사람』",
-    "summary": "니혼햄 파이터즈 관련 — 감독·코치진 인사와 선임·퇴임 소식을 전하는 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CWjRGdFpPQ083eUwwa05CdXdJbmlyMjZtbmZNRmwxc29UZklYX3NLT2xlUmZUTGNTRkllM2VUTDU2ZXlpM252YjdBaFRDeHRyNEI3Zw?oc=5",
-    "time": "오늘 08:54",
-    "is_today": true,
-    "media": "주니치 신문 웹",
-    "team": "니혼햄 파이터즈",
-    "color": "#06B6D4",
-    "category": "👔 감독·코치진"
-  },
-  {
-    "title": "프로야구 사상 최초의 「V10」을 실현시키기 위해서 소프트뱅크 시로시마 켄지 CBO가 생각하는 진정한 의미의 「보강」이란 「초등학생이나 중학생의 가능성이」 (니시스포 WEB OTTO!)",
-    "summary": "소프트뱅크 호크스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZVMwZDRwb01TbjVzbVp6dFpfcVNsbzA4dDdlUjZOVElyTUF0Yi1weTVsZUhpd0FlMzFURVBQRl9uSDRpeEplbk16WV9TWTJKLURrVzFLYy1Na3NDUUpTZC1nVW5aX08xQmZ4akxMWndITlRtVjlaWlJPTGp6cnZvQ3lweFZvMENua3Z2Snd3?oc=5",
-    "time": "오늘 08:32",
-    "is_today": true,
-    "media": "야후 뉴스",
-    "team": "소프트뱅크 호크스",
-    "color": "#FBBF24",
-    "category": "📰 구단 소식"
-  },
-  {
-    "title": "일본 제일 빠른 세 파 신인왕 예상",
-    "summary": "한신 타이거스 관련 — 구단 공식 발표와 각종 소식을 전하는 기사입니다.",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZnJiV1k2REllMlJDVl82Z2Rpcktfckg5Znpwa1M3dnYwTjFnN2xKR0N2a2lOMUJoSkxleGJHUm9YLXo3ZnlSVHBGUVE2Q1RfT3hXS3NiMm9TMFZTWW5tQXBpMzRzcUFuZTJzU3RXTU5nY3VXX2gzNW44NGpiUWVBVA?oc=5",
-    "time": "오늘 07:49",
-    "is_today": true,
-    "media": "코코카라넥스트",
-    "team": "한신 타이거스",
-    "color": "#EAB308",
-    "category": "📰 구단 소식"
   }
 ]
